@@ -1,0 +1,58 @@
+{
+  "duration": 60,
+  "browser": "161.0.8219.4",
+  "rows": [
+    {
+      "elapsedMs": 60014.19999998808,
+      "phase": "running",
+      "tick": 21605,
+      "simSeconds": 180.04166666666666,
+      "dropsMs": 0,
+      "kills": 442,
+      "damage": 225153.9456000027,
+      "mainShots": 223,
+      "subShots": 0,
+      "turretShots": 0,
+      "fps": 59.98580335988341,
+      "frame": {
+        "count": 3600,
+        "p95": 16.700000000004366,
+        "max": 33.39999999999998,
+        "over100": 0
+      },
+      "work": {
+        "count": 3601,
+        "p95": 2.899999976158142,
+        "max": 10.199999988079071,
+        "over100": 0
+      },
+      "voices": {
+        "peak": 10,
+        "dropped": 623,
+        "played": 1610,
+        "active": 3
+      },
+      "meter": {
+        "peak": 0.42751848697662354,
+        "samples": 5685248,
+        "clipped": 0
+      },
+      "audioState": "running",
+      "sampleRate": 48000,
+      "afterPause": {
+        "peak": 10,
+        "dropped": 623,
+        "played": 1611,
+        "active": 0
+      },
+      "scheduledVoicePeak": 10,
+      "label": "nuke-3x-audio",
+      "preset": "nuke",
+      "speed": 3,
+      "muted": false,
+      "errors": [],
+      "peakDbfs": -7.380902010840636,
+      "passed": true
+    }
+  ]
+}

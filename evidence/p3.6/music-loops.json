@@ -1,0 +1,20 @@
+[
+  {
+    "name": "home",
+    "seconds": 40,
+    "peak": 0.028497731313109398,
+    "cycleDifference": 3.902241587638855e-7,
+    "boundaryJump": 0,
+    "biggestJump": 0.01326747564598918,
+    "nonFinite": 0
+  },
+  {
+    "name": "battle",
+    "seconds": 64,
+    "peak": 0.03356187790632248,
+    "cycleDifference": 7.450580596923828e-9,
+    "boundaryJump": 0,
+    "biggestJump": 0.013221522327512503,
+    "nonFinite": 0
+  }
+]

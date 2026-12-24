@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" stroke-linejoin="round" stroke-linecap="round">
+<path d="M22 5H106L123 22V106L106 123H22L5 106V22Z" fill="#100b21" stroke="#ff6940" stroke-width="6"/>
+<g transform="translate(12 14) scale(.81)">
+<path d="M40 33V11H88V33Z" fill="#734476" stroke="#100b21" stroke-width="6"/>
+<path d="M52 12H76V27H52Z" fill="#100b21" stroke="#100b21" stroke-width="0"/>
+<path d="M47 25V9H81V25Z" fill="#a992c8" stroke="#100b21" stroke-width="5"/>
+<path d="M54 13H62V22H54Z" fill="#fff6df" stroke="#100b21" stroke-width="0"/>
+<path d="M35 41L43 26H85L93 41L88 94L78 102H50L40 94Z" fill="#573462" stroke="#100b21" stroke-width="6"/>
+<path d="M48 28L22 36L9 63L14 84L34 97L47 83Z" fill="#f12d34" stroke="#100b21" stroke-width="6"/>
+<path d="M15 67L33 78L45 66L42 85L34 93L16 81Z" fill="#9e1542" stroke="#100b21" stroke-width="0"/>
+<path d="M16 61L27 40L43 33L31 47L25 64Z" fill="#ffad70" stroke="#100b21" stroke-width="0"/>
+<path d="M24 66L35 51L29 70Z" fill="#fff6df" stroke="#100b21" stroke-width="0"/>
+<path d="M20 76L32 82" fill="none" stroke="#100b21" stroke-width="4"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M48 28L22 36L9 63L14 84L34 97L47 83Z" fill="#f12d34" stroke="#100b21" stroke-width="6"/>
+<path d="M15 67L33 78L45 66L42 85L34 93L16 81Z" fill="#9e1542" stroke="#100b21" stroke-width="0"/>
+<path d="M16 61L27 40L43 33L31 47L25 64Z" fill="#ffad70" stroke="#100b21" stroke-width="0"/>
+<path d="M24 66L35 51L29 70Z" fill="#fff6df" stroke="#100b21" stroke-width="0"/>
+<path d="M20 76L32 82" fill="none" stroke="#100b21" stroke-width="4"/>
+</g>
+<path d="M42 37L49 26H79L86 37L82 78L64 88L46 78Z" fill="#fff6df" stroke="#100b21" stroke-width="5"/>
+<path d="M78 30L83 38L79 77L64 84L64 77L72 70Z" fill="#c496a5" stroke="#100b21" stroke-width="0"/>
+<path d="M45 41H83L81 56H47Z" fill="#f12d34" stroke="#100b21" stroke-width="3"/>
+<path d="M54 62H74L64 74Z" fill="#fc7230" stroke="#100b21" stroke-width="3"/>
+<path d="M46 87L81 87L77 97H51Z" fill="#ffcf18" stroke="#100b21" stroke-width="4"/>
+</g>
+</svg>

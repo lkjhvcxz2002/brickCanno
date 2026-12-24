@@ -1,0 +1,68 @@
+[
+  {
+    "pilotId": null,
+    "rounds": 0,
+    "hits": 146,
+    "laserHits": 0,
+    "damage": 762,
+    "kills": 74,
+    "seconds": 145.775,
+    "xp": 8,
+    "combo": 2
+  },
+  {
+    "pilotId": "R01",
+    "rounds": 0,
+    "hits": 146,
+    "laserHits": 0,
+    "damage": 762,
+    "kills": 74,
+    "seconds": 145.775,
+    "xp": 8,
+    "combo": 2
+  },
+  {
+    "pilotId": "R06",
+    "rounds": 0,
+    "hits": 146,
+    "laserHits": 0,
+    "damage": 762,
+    "kills": 74,
+    "seconds": 145.775,
+    "xp": 8,
+    "combo": 2
+  },
+  {
+    "pilotId": "R11",
+    "rounds": 0,
+    "hits": 150,
+    "laserHits": 8,
+    "damage": 882,
+    "kills": 83,
+    "seconds": 149.375,
+    "xp": 8,
+    "combo": 2
+  },
+  {
+    "pilotId": "R16",
+    "rounds": 0,
+    "hits": 146,
+    "laserHits": 0,
+    "damage": 762,
+    "kills": 74,
+    "seconds": 145.775,
+    "xp": 8,
+    "combo": 2
+  },
+  {
+    "pilotId": "R25",
+    "rounds": 0,
+    "hits": 146,
+    "laserHits": 0,
+    "damage": 762,
+    "kills": 74,
+    "seconds": 145.775,
+    "xp": 8,
+    "combo": 2
+  }
+]

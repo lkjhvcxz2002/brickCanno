@@ -1,0 +1,23 @@
+{
+  "peak": 0.536963939666748,
+  "sequence": [
+    "hit",
+    "hit",
+    "kill",
+    "armor",
+    "armor",
+    "kill",
+    "shield",
+    "shield",
+    "shieldBreak",
+    "hit",
+    "blast",
+    "burn",
+    "lightning",
+    "frost",
+    "split",
+    "nova",
+    "plasma",
+    "fission"
+  ]
+}

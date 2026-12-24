@@ -1,0 +1,122 @@
+{
+  "contexts": 1,
+  "played": 18,
+  "network": false,
+  "backgroundSeconds": 10,
+  "backgroundPaused": true,
+  "touchCombo": 2,
+  "restarts": [
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    },
+    {
+      "contexts": 1,
+      "frames": 1,
+      "live": 0,
+      "listeners": {
+        "visibilitychange": 2,
+        "pointerdown": 3,
+        "keydown": 2,
+        "keyup": 1
+      }
+    }
+  ],
+  "networkRequests": [],
+  "errors": []
+}

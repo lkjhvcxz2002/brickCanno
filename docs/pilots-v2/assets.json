@@ -1,0 +1,322 @@
+{
+  "sizePx": 256,
+  "artboard": [
+    720,
+    960
+  ],
+  "origin": "top",
+  "items": [
+    {
+      "id": "r01-pod",
+      "desc": "雙翼浮游砲，待機",
+      "width": 68,
+      "height": 68,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r01-pod.svg",
+      "png": "assets/png/r01-pod.png"
+    },
+    {
+      "id": "r01-armed",
+      "desc": "全面轟炸，展翼砲座",
+      "width": 74,
+      "height": 74,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r01-armed.svg",
+      "png": "assets/png/r01-armed.png"
+    },
+    {
+      "id": "r01-rocket",
+      "desc": "追蹤火箭，噴口 y=110/128",
+      "width": 46,
+      "height": 46,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r01-rocket.svg",
+      "png": "assets/png/r01-rocket.png"
+    },
+    {
+      "id": "r01-plume",
+      "desc": "火焰尾跡",
+      "width": 64,
+      "height": 96,
+      "anchor": [
+        0.5,
+        0.03
+      ],
+      "svg": "assets/svg/r01-plume.svg",
+      "png": "assets/png/r01-plume.png"
+    },
+    {
+      "id": "r01-impact",
+      "desc": "火箭命中衝擊環",
+      "width": 112,
+      "height": 112,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r01-impact.svg",
+      "png": "assets/png/r01-impact.png"
+    },
+    {
+      "id": "r06-star",
+      "desc": "追加星彈",
+      "width": 47,
+      "height": 47,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r06-star.svg",
+      "png": "assets/png/r06-star.png"
+    },
+    {
+      "id": "r06-gold",
+      "desc": "火力解放，主星",
+      "width": 55,
+      "height": 55,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r06-gold.svg",
+      "png": "assets/png/r06-gold.png"
+    },
+    {
+      "id": "r06-copy",
+      "desc": "複製星彈",
+      "width": 33,
+      "height": 33,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r06-copy.svg",
+      "png": "assets/png/r06-copy.png"
+    },
+    {
+      "id": "r06-streak",
+      "desc": "星彈軌跡",
+      "width": 52,
+      "height": 108,
+      "anchor": [
+        0.5,
+        0.02
+      ],
+      "svg": "assets/svg/r06-streak.svg",
+      "png": "assets/png/r06-streak.png"
+    },
+    {
+      "id": "r06-reflect",
+      "desc": "側牆折射火花",
+      "width": 62,
+      "height": 62,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r06-reflect.svg",
+      "png": "assets/png/r06-reflect.png"
+    },
+    {
+      "id": "r06-nova",
+      "desc": "星爆收尾",
+      "width": 105,
+      "height": 105,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r06-nova.svg",
+      "png": "assets/png/r06-nova.png"
+    },
+    {
+      "id": "r25-fire",
+      "desc": "重組友機 火・爆裂",
+      "width": 60,
+      "height": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-fire.svg",
+      "png": "assets/png/r25-fire.png"
+    },
+    {
+      "id": "r25-bolt-0",
+      "desc": "友軍投射物 火・爆裂",
+      "width": 21,
+      "height": 34,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-bolt-0.svg",
+      "png": "assets/png/r25-bolt-0.png"
+    },
+    {
+      "id": "r25-ice",
+      "desc": "重組友機 水・減速",
+      "width": 60,
+      "height": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-ice.svg",
+      "png": "assets/png/r25-ice.png"
+    },
+    {
+      "id": "r25-bolt-1",
+      "desc": "友軍投射物 水・減速",
+      "width": 21,
+      "height": 34,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-bolt-1.svg",
+      "png": "assets/png/r25-bolt-1.png"
+    },
+    {
+      "id": "r25-split",
+      "desc": "重組友機 木・雙發",
+      "width": 60,
+      "height": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-split.svg",
+      "png": "assets/png/r25-split.png"
+    },
+    {
+      "id": "r25-bolt-2",
+      "desc": "友軍投射物 木・雙發",
+      "width": 21,
+      "height": 34,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-bolt-2.svg",
+      "png": "assets/png/r25-bolt-2.png"
+    },
+    {
+      "id": "r25-arc",
+      "desc": "重組友機 雷・跳電",
+      "width": 60,
+      "height": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-arc.svg",
+      "png": "assets/png/r25-arc.png"
+    },
+    {
+      "id": "r25-bolt-3",
+      "desc": "友軍投射物 雷・跳電",
+      "width": 21,
+      "height": 34,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-bolt-3.svg",
+      "png": "assets/png/r25-bolt-3.png"
+    },
+    {
+      "id": "r25-rebuild",
+      "desc": "殘骸掃描網格",
+      "width": 66,
+      "height": 66,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-rebuild.svg",
+      "png": "assets/png/r25-rebuild.png"
+    },
+    {
+      "id": "r25-scrap",
+      "desc": "重組碎片",
+      "width": 91,
+      "height": 91,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-scrap.svg",
+      "png": "assets/png/r25-scrap.png"
+    },
+    {
+      "id": "r25-launch",
+      "desc": "友軍突擊尾焰",
+      "width": 42,
+      "height": 80,
+      "anchor": [
+        0.5,
+        0.04
+      ],
+      "svg": "assets/svg/r25-launch.svg",
+      "png": "assets/png/r25-launch.png"
+    },
+    {
+      "id": "r25-link",
+      "desc": "接管鎖定框",
+      "width": 78,
+      "height": 78,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-link.svg",
+      "png": "assets/png/r25-link.png"
+    },
+    {
+      "id": "r01-icon",
+      "desc": "角色帶技能圖示",
+      "width": 54,
+      "height": 54,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r01-icon.svg",
+      "png": "assets/png/r01-icon.png"
+    },
+    {
+      "id": "r06-icon",
+      "desc": "角色帶技能圖示",
+      "width": 54,
+      "height": 54,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r06-icon.svg",
+      "png": "assets/png/r06-icon.png"
+    },
+    {
+      "id": "r25-icon",
+      "desc": "角色帶技能圖示",
+      "width": 54,
+      "height": 54,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "svg": "assets/svg/r25-icon.svg",
+      "png": "assets/png/r25-icon.png"
+    }
+  ]
+}

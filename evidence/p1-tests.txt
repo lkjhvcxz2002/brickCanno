@@ -1,0 +1,43 @@
+✔ initial four rows, 9 columns, stable IDs and independent speed (2.89546ms)
+✔ same-column queue preserves gaps and releases on next step (10.279706ms)
+✔ spawn at interval, skip occupied entrances without debt (0.622183ms)
+✔ death boundary exact and ignores destroyed bricks (0.159584ms)
+seed 42 first offer at 2.6333333333333333 seconds
+✔ seed 42 first five-card offer within 10 seconds and real selection (26.68109ms)
+✔ identical seed/actions produce identical complete runs at same tick (187.328857ms)
+✔ pause and choice freeze all state; reroll/resume invalid (3.546344ms)
+✔ queued level-ups keep XP remainder and reject stale or invalid offers (0.527454ms)
+✔ CD lower bound replaces haste by lifetime while other four cards remain (0.395691ms)
+✔ death is checked before fire and only settles once (0.461417ms)
+✔ first shot at step one; one second CD and shot snapshot after upgrades (0.962893ms)
+✔ event metrics count only actual damage and each kill once (0.369482ms)
+✔ getView exposes cheap read-only fields (0.826252ms)
+✔ direct hit budget 0/0 (3.387502ms)
+✔ direct hit budget 0/1 (2.741574ms)
+✔ direct hit budget 1/0 (1.111151ms)
+✔ direct hit budget 1/1 (1.055949ms)
+✔ destroyed brick still reflects and effective damage is capped (0.976723ms)
+✔ high-speed thin brick cannot be tunneled through (0.278999ms)
+✔ a slow piercing bullet does not damage while still overlapping (0.707248ms)
+✔ rounded corners: reject broad-phase-only path and find real circular normal (0.194756ms)
+✔ wall corner reflects both axes without spending budget (0.290817ms)
+✔ first floor reflection raises shallow angles; later floor reflection mirrors (0.503609ms)
+✔ free ceiling and side walls; lifetime ends at step 720 (3.123854ms)
+✔ same-time brick contacts are resolved by ascending ID (0.328672ms)
+✔ three deterministic independent RNG streams (2.20062ms)
+✔ fixed clock gives identical steps for 30/60/120 Hz (1.516685ms)
+✔ frame catch-up cap, drop accounting and pause/restart reset (0.506143ms)
+✔ stops catch-up immediately on a modal (0.268294ms)
+✔ sweep overshoot mirrors and volley shifts within legal range (0.679868ms)
+UI fixture result: 06:59 Lv.27 擊破 765 selections 26
+UI fixture result: 06:59 Lv.27 擊破 765 selections 26
+✔ main UI plays a complete natural run with one animation loop and 10 clean restarts (693.525877ms)
+✔ portable HTML executes the same complete UI flow (3186.582317ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4031.902574

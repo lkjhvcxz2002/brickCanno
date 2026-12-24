@@ -1,0 +1,256 @@
+TAP version 13
+# Subtest: nova requires both ranks, retains source slot and only appears once
+ok 1 - nova requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 16.8259
+  type: 'test'
+  ...
+# Subtest: plasma requires both ranks, retains source slot and only appears once
+ok 2 - plasma requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 2.7777
+  type: 'test'
+  ...
+# Subtest: fission requires both ranks, retains source slot and only appears once
+ok 3 - fission requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 1.6486
+  type: 'test'
+  ...
+# Subtest: nova freezes only surviving direct explosion victims, never extends freeze or spreads through chain
+ok 4 - nova freezes only surviving direct explosion victims, never extends freeze or spreads through chain
+  ---
+  duration_ms: 11.458
+  type: 'test'
+  ...
+# Subtest: plasma pulses at 30-tick intervals, picks nearest by ID and uses launch panel damage without overload
+ok 5 - plasma pulses at 30-tick intervals, picks nearest by ID and uses launch panel damage without overload
+  ---
+  duration_ms: 4.6279
+  type: 'test'
+  ...
+# Subtest: nuclear fission adds four 25% children to normal split once even on lethal direct hit
+ok 6 - nuclear fission adds four 25% children to normal split once even on lethal direct hit
+  ---
+  duration_ms: 1.9795
+  type: 'test'
+  ...
+# Subtest: evolved shots keep source max-rank effects and offer cards stay slot-free
+ok 7 - evolved shots keep source max-rank effects and offer cards stay slot-free
+  ---
+  duration_ms: 2.4454
+  type: 'test'
+  ...
+# Subtest: plasma pulses only from living main shots and leaves source lightning intact
+ok 8 - plasma pulses only from living main shots and leaves source lightning intact
+  ---
+  duration_ms: 3.7685
+  type: 'test'
+  ...
+# Subtest: UI displays the evolution name in the same occupied slot
+ok 9 - UI displays the evolution name in the same occupied slot
+  ---
+  duration_ms: 40.7486
+  type: 'test'
+  ...
+# Subtest: queued expansions give 5, 6, 7, 7 at one tick even with three occupied slots
+ok 10 - queued expansions give 5, 6, 7, 7 at one tick even with three occupied slots
+  ---
+  duration_ms: 11.1451
+  type: 'test'
+  ...
+# Subtest: reroll spends once, preserves count and rejects stale actions without mutation
+ok 11 - reroll spends once, preserves count and rejects stale actions without mutation
+  ---
+  duration_ms: 4.5912
+  type: 'test'
+  ...
+# Subtest: reserve evolution and owned special, enforce prerequisites, cap and evolved source
+ok 12 - reserve evolution and owned special, enforce prerequisites, cap and evolved source
+  ---
+  duration_ms: 1.2241
+  type: 'test'
+  ...
+# Subtest: seven distinct legal cards remain for 1000 seeds after all finite bases cap
+ok 13 - seven distinct legal cards remain for 1000 seeds after all finite bases cap
+  ---
+  duration_ms: 236.339
+  type: 'test'
+  ...
+# Subtest: D1 timeout commits once, cancellation and demo never charge
+ok 14 - D1 timeout commits once, cancellation and demo never charge
+  ---
+  duration_ms: 11.6607
+  type: 'test'
+  ...
+# Subtest: A1–2 captain charges, waits, launches exactly 128 and reacquires
+ok 15 - A1–2 captain charges, waits, launches exactly 128 and reacquires
+  ---
+  duration_ms: 48.7928
+  type: 'test'
+  ...
+# Subtest: B1–4 full stars, extension, pause, capped copies and TTL restoration
+ok 16 - B1–4 full stars, extension, pause, capped copies and TTL restoration
+  ---
+  duration_ms: 166.8914
+  type: 'test'
+  ...
+# Subtest: B2–3 half stars retain progress through misses, ordinary opening
+ok 17 - B2–3 half stars retain progress through misses, ordinary opening
+  ---
+  duration_ms: 0.8552
+  type: 'test'
+  ...
+# Subtest: C1–4 AI counts each cleared color once, caps conversions and rushes
+ok 18 - C1–4 AI counts each cleared color once, caps conversions and rushes
+  ---
+  duration_ms: 10.667
+  type: 'test'
+  ...
+# Subtest: AI uses actual refill groups and never repeats their color after expiration
+ok 19 - AI uses actual refill groups and never repeats their color after expiration
+  ---
+  duration_ms: 3.329
+  type: 'test'
+  ...
+# Subtest: C02 cancelled, accepted empty, duplicate and no pilot
+ok 20 - C02 cancelled, accepted empty, duplicate and no pilot
+  ---
+  duration_ms: 32.4472
+  type: 'test'
+  ...
+# Subtest: R25 eleven completed picks never grant extra cards or repeat stale choices
+ok 21 - R25 eleven completed picks never grant extra cards or repeat stale choices
+  ---
+  duration_ms: 7.9473
+  type: 'test'
+  ...
+# Subtest: C08 identical seven volleys at all speeds, choice freeze and immutable panel
+ok 22 - C08 identical seven volleys at all speeds, choice freeze and immutable panel
+  ---
+  duration_ms: 106.9489
+  type: 'test'
+  ...
+# Subtest: C08 all pilots preserve cascade XP, late release deduplication and board
+ok 23 - C08 all pilots preserve cascade XP, late release deduplication and board
+  ---
+  duration_ms: 40.2892
+  type: 'test'
+  ...
+# Subtest: C05 charge 0-5, pause after third and restart
+ok 24 - C05 charge 0-5, pause after third and restart
+  ---
+  duration_ms: 65.3863
+  type: 'test'
+  ...
+# Subtest: C04 beam lanes, overlap, multi-shot, dead and empty targets
+ok 25 - C04 beam lanes, overlap, multi-shot, dead and empty targets
+  ---
+  duration_ms: 3.503
+  type: 'test'
+  ...
+# Subtest: R01 counts separate red groups and merges a six-line
+ok 26 - R01 counts separate red groups and merges a six-line
+  ---
+  duration_ms: 0.7174
+  type: 'test'
+  ...
+# Subtest: R11 kills during a cascade defer choices and preserve both XP sources
+ok 27 - R11 kills during a cascade defer choices and preserve both XP sources
+  ---
+  duration_ms: 11.8429
+  type: 'test'
+  ...
+# Subtest: C03 exact first groups ignore subsequent combos
+ok 28 - C03 exact first groups ignore subsequent combos
+  ---
+  duration_ms: 1.6283
+  type: 'test'
+  ...
+# Subtest: five presets validate and keep the documented loadout
+ok 29 - five presets validate and keep the documented loadout
+  ---
+  duration_ms: 88.542
+  type: 'test'
+  ...
+# Subtest: stars and tesla fire the documented main-shot counts in one second
+ok 30 - stars and tesla fire the documented main-shot counts in one second
+  ---
+  duration_ms: 16.4824
+  type: 'test'
+  ...
+# Subtest: invalid slot count, missing prerequisites, and out-of-range HP or interval are rejected
+ok 31 - invalid slot count, missing prerequisites, and out-of-range HP or interval are rejected
+  ---
+  duration_ms: 1.0232
+  type: 'test'
+  ...
+# Subtest: death off removes crossed bricks without ending or granting XP
+ok 32 - death off removes crossed bricks without ending or granting XP
+  ---
+  duration_ms: 1.4822
+  type: 'test'
+  ...
+# Subtest: applying a new HP restarts the demo at tick 0
+ok 33 - applying a new HP restarts the demo at tick 0
+  ---
+  duration_ms: 25.9751
+  type: 'test'
+  ...
+# Subtest: demo ignores profile tech, skips card selection, and does not write localStorage
+ok 34 - demo ignores profile tech, skips card selection, and does not write localStorage
+  ---
+  duration_ms: 1.4827
+  type: 'test'
+  ...
+# Subtest: demo spawn stays normal after 30 seconds and uses the preset interval
+ok 35 - demo spawn stays normal after 30 seconds and uses the preset interval
+  ---
+  duration_ms: 91.3713
+  type: 'test'
+  ...
+# Subtest: settling Lv.4, 25 kills and 65 seconds awards 7 parts once, and the first damage tech costs 5
+ok 36 - settling Lv.4, 25 kills and 65 seconds awards 7 parts once, and the first damage tech costs 5
+  ---
+  duration_ms: 6.1766
+  type: 'test'
+  ...
+# Subtest: bounce hits unlock the turret skin at 50 and 600 seconds unlocks the rapid cannon
+ok 37 - bounce hits unlock the turret skin at 50 and 600 seconds unlocks the rapid cannon
+  ---
+  duration_ms: 2.2886
+  type: 'test'
+  ...
+# Subtest: a direct hit after a brick bounce increments bounceHits only when the shield does not block
+ok 38 - a direct hit after a brick bounce increments bounceHits only when the shield does not block
+  ---
+  duration_ms: 11.8999
+  type: 'test'
+  ...
+# Subtest: corrupt saves, unknown versions, and storage failures keep the original text and stay playable
+ok 39 - corrupt saves, unknown versions, and storage failures keep the original text and stay playable
+  ---
+  duration_ms: 1.6994
+  type: 'test'
+  ...
+# Subtest: demo, restart, and leaving home do not change the normal save
+ok 40 - demo, restart, and leaving home do not change the normal save
+  ---
+  duration_ms: 2.6813
+  type: 'test'
+  ...
+# Subtest: saved profile reloads tech, cannon choice and best record
+ok 41 - saved profile reloads tech, cannon choice and best record
+  ---
+  duration_ms: 1.8405
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 711.6799

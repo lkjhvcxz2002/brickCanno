@@ -1,0 +1,261 @@
+{
+  "duration": 60,
+  "browser": "161.0.8219.4",
+  "rows": [
+    {
+      "elapsedMs": 60011,
+      "phase": "running",
+      "tick": 7203,
+      "simSeconds": 60.025,
+      "dropsMs": 0,
+      "kills": 170,
+      "damage": 87701.25624999907,
+      "mainShots": 2408,
+      "subShots": 4730,
+      "turretShots": 0,
+      "fps": 59.83902951125627,
+      "frame": {
+        "count": 3591,
+        "p95": 16.799999999995634,
+        "max": 50.10000000000002,
+        "over100": 0
+      },
+      "work": {
+        "count": 3592,
+        "p95": 9.299999952316284,
+        "max": 33.80000001192093,
+        "over100": 0
+      },
+      "voices": {
+        "peak": 0,
+        "dropped": 0,
+        "played": 0,
+        "active": 0
+      },
+      "meter": {
+        "peak": 0,
+        "samples": 5734400,
+        "clipped": 0
+      },
+      "audioState": "running",
+      "sampleRate": 48000,
+      "afterPause": {
+        "peak": 0,
+        "dropped": 0,
+        "played": 0,
+        "active": 0
+      },
+      "label": "stars-1x-muted",
+      "preset": "stars",
+      "speed": 1,
+      "muted": true,
+      "errors": [],
+      "peakDbfs": null,
+      "passed": true
+    },
+    {
+      "elapsedMs": 60011.89999997616,
+      "phase": "running",
+      "tick": 7201,
+      "simSeconds": 60.00833333333333,
+      "dropsMs": 0,
+      "kills": 170,
+      "damage": 87672.38124999907,
+      "mainShots": 2408,
+      "subShots": 4724,
+      "turretShots": 0,
+      "fps": 59.9714389979559,
+      "frame": {
+        "count": 3599,
+        "p95": 16.799999999995634,
+        "max": 33.400000000001455,
+        "over100": 0
+      },
+      "work": {
+        "count": 3600,
+        "p95": 7,
+        "max": 15.600000023841858,
+        "over100": 0
+      },
+      "voices": {
+        "peak": 10,
+        "dropped": 15110,
+        "played": 3505,
+        "active": 5
+      },
+      "meter": {
+        "peak": 0.40101251006126404,
+        "samples": 5750784,
+        "clipped": 0
+      },
+      "audioState": "running",
+      "sampleRate": 48000,
+      "afterPause": {
+        "peak": 10,
+        "dropped": 15110,
+        "played": 3506,
+        "active": 0
+      },
+      "label": "stars-1x-audio",
+      "preset": "stars",
+      "speed": 1,
+      "muted": false,
+      "errors": [],
+      "peakDbfs": -7.936841576732058,
+      "passed": true
+    },
+    {
+      "elapsedMs": 60007.5,
+      "phase": "running",
+      "tick": 21605,
+      "simSeconds": 180.04166666666666,
+      "dropsMs": 0,
+      "kills": 440,
+      "damage": 221604.2468749764,
+      "mainShots": 7208,
+      "subShots": 14318,
+      "turretShots": 0,
+      "fps": 59.62588009832104,
+      "frame": {
+        "count": 3578,
+        "p95": 16.799999999995634,
+        "max": 50,
+        "over100": 0
+      },
+      "work": {
+        "count": 3579,
+        "p95": 9.299999952316284,
+        "max": 37.80000001192093,
+        "over100": 0
+      },
+      "voices": {
+        "peak": 0,
+        "dropped": 0,
+        "played": 0,
+        "active": 0
+      },
+      "meter": {
+        "peak": 0,
+        "samples": 5750784,
+        "clipped": 0
+      },
+      "audioState": "running",
+      "sampleRate": 48000,
+      "afterPause": {
+        "peak": 0,
+        "dropped": 0,
+        "played": 0,
+        "active": 0
+      },
+      "label": "stars-3x-muted",
+      "preset": "stars",
+      "speed": 3,
+      "muted": true,
+      "errors": [],
+      "peakDbfs": null,
+      "passed": true
+    },
+    {
+      "elapsedMs": 60020.5,
+      "phase": "running",
+      "tick": 21605,
+      "simSeconds": 180.04166666666666,
+      "dropsMs": 0,
+      "kills": 440,
+      "damage": 221604.2468749764,
+      "mainShots": 7208,
+      "subShots": 14318,
+      "turretShots": 0,
+      "fps": 59.61296557009688,
+      "frame": {
+        "count": 3578,
+        "p95": 16.700000000004366,
+        "max": 33.400000000001455,
+        "over100": 0
+      },
+      "work": {
+        "count": 3579,
+        "p95": 9.899999976158142,
+        "max": 28,
+        "over100": 0
+      },
+      "voices": {
+        "peak": 12,
+        "dropped": 44300,
+        "played": 4846,
+        "active": 9
+      },
+      "meter": {
+        "peak": 0.4176327586174011,
+        "samples": 5750784,
+        "clipped": 0
+      },
+      "audioState": "running",
+      "sampleRate": 48000,
+      "afterPause": {
+        "peak": 12,
+        "dropped": 44300,
+        "played": 4847,
+        "active": 0
+      },
+      "label": "stars-3x-audio",
+      "preset": "stars",
+      "speed": 3,
+      "muted": false,
+      "errors": [],
+      "peakDbfs": -7.584108862530279,
+      "passed": true
+    },
+    {
+      "elapsedMs": 60018.5,
+      "phase": "running",
+      "tick": 7203,
+      "simSeconds": 60.025,
+      "dropsMs": 0,
+      "kills": 191,
+      "damage": 100098.63040000047,
+      "mainShots": 75,
+      "subShots": 0,
+      "turretShots": 0,
+      "fps": 60.01482876113199,
+      "frame": {
+        "count": 3602,
+        "p95": 16.700000000004366,
+        "max": 16.80000000000291,
+        "over100": 0
+      },
+      "work": {
+        "count": 3603,
+        "p95": 3.700000047683716,
+        "max": 13.400000035762787,
+        "over100": 0
+      },
+      "voices": {
+        "peak": 0,
+        "dropped": 0,
+        "played": 0,
+        "active": 0
+      },
+      "meter": {
+        "peak": 0,
+        "samples": 5750784,
+        "clipped": 0
+      },
+      "audioState": "running",
+      "sampleRate": 48000,
+      "afterPause": {
+        "peak": 0,
+        "dropped": 0,
+        "played": 0,
+        "active": 0
+      },
+      "label": "nuke-1x-muted",
+      "preset": "nuke",
+      "speed": 1,
+      "muted": true,
+      "errors": [],
+      "peakDbfs": null,
+      "passed": true
+    }
+  ]
+}

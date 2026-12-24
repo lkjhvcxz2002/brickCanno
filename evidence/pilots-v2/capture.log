@@ -1,0 +1,68 @@
+R01-1x { hand: 1, progress: 1, combo: 2, tick: 276, end: 0 }
+R01-1x { hand: 2, progress: 2, combo: 2, tick: 550, end: 0 }
+R01-1x { hand: 3, progress: 3, combo: 1, tick: 776, end: 1511 }
+R01-3x { hand: 1, progress: 1, combo: 2, tick: 276, end: 0 }
+R01-3x { hand: 2, progress: 2, combo: 2, tick: 542, end: 0 }
+R01-3x { hand: 3, progress: 3, combo: 1, tick: 762, end: 1503 }
+R06-1x { hand: 1, progress: 2, combo: 3, tick: 274, end: 0 }
+R06-1x { hand: 2, progress: 4, combo: 4, tick: 548, end: 0 }
+R06-1x { hand: 3, progress: 6, combo: 4, tick: 776, end: 1749 }
+R06-3x { hand: 1, progress: 2, combo: 3, tick: 266, end: 0 }
+R06-3x { hand: 2, progress: 4, combo: 4, tick: 534, end: 0 }
+R06-3x { hand: 3, progress: 6, combo: 4, tick: 762, end: 1735 }
+R25-1x { hand: 1, progress: 2, combo: 2, tick: 276, end: 0 }
+R25-1x { hand: 2, progress: 3, combo: 1, tick: 550, end: 0 }
+R25-1x { hand: 3, progress: 4, combo: 1, tick: 778, end: 1787 }
+R25-3x { hand: 1, progress: 2, combo: 2, tick: 276, end: 0 }
+R25-3x { hand: 2, progress: 3, combo: 1, tick: 542, end: 0 }
+R25-3x { hand: 3, progress: 4, combo: 1, tick: 770, end: 1779 }
+PASS [
+  {
+    id: 'R01',
+    speed: 1,
+    median: 1.2999999523162842,
+    p95: 3,
+    max: 41.299999952316284,
+    frames: 131
+  },
+  {
+    id: 'R01',
+    speed: 3,
+    median: 1.7000000476837158,
+    p95: 4.299999952316284,
+    max: 17.899999976158142,
+    frames: 46
+  },
+  {
+    id: 'R06',
+    speed: 1,
+    median: 1.600000023841858,
+    p95: 3.399999976158142,
+    max: 16.300000071525574,
+    frames: 151
+  },
+  {
+    id: 'R06',
+    speed: 3,
+    median: 1.7000000476837158,
+    p95: 4.099999904632568,
+    max: 15.700000047683716,
+    frames: 53
+  },
+  {
+    id: 'R25',
+    speed: 1,
+    median: 1.3000000715255737,
+    p95: 3.700000047683716,
+    max: 18.200000047683716,
+    frames: 154
+  },
+  {
+    id: 'R25',
+    speed: 3,
+    median: 1.5,
+    p95: 3.5999999046325684,
+    max: 19.5,
+    frames: 54
+  }
+]

@@ -1,0 +1,190 @@
+TAP version 13
+# Subtest: all starting boards have four rows, six columns, no free XP and a playable move
+ok 1 - all starting boards have four rows, six columns, no free XP and a playable move
+  ---
+  duration_ms: 50.4433
+  type: 'test'
+  ...
+# Subtest: straight lines award 3/5/8/12 and crossing matches count each orb once
+ok 2 - straight lines award 3/5/8/12 and crossing matches count each orb once
+  ---
+  duration_ms: 0.787
+  type: 'test'
+  ...
+# Subtest: separate matches count as separate combos regardless of color or length
+ok 3 - separate matches count as separate combos regardless of color or length
+  ---
+  duration_ms: 1.3339
+  type: 'test'
+  ...
+# Subtest: combo bonus begins on the fourth group and compounds per group
+ok 4 - combo bonus begins on the fourth group and compounds per group
+  ---
+  duration_ms: 0.6548
+  type: 'test'
+  ...
+# Subtest: drag swaps the entire path, rejects teleport and restores original board on cancel
+ok 5 - drag swaps the entire path, rejects teleport and restores original board on cancel
+  ---
+  duration_ms: 0.7335
+  type: 'test'
+  ...
+# Subtest: gravity preserves survivors and the same seed reproduces cascades
+ok 6 - gravity preserves survivors and the same seed reproduces cascades
+  ---
+  duration_ms: 1.4949
+  type: 'test'
+  ...
+# Subtest: without enemies, completed moves grant XP, queue levels and never share combat RNG
+ok 7 - without enemies, completed moves grant XP, queue levels and never share combat RNG
+  ---
+  duration_ms: 17.2929
+  type: 'test'
+  ...
+# Subtest: XP tech and bonus cards scale matched orbs exactly once
+ok 8 - XP tech and bonus cards scale matched orbs exactly once
+  ---
+  duration_ms: 14.1661
+  type: 'test'
+  ...
+# Subtest: pause cancels a drag, freezes refill and blocks new moves in demo and after death
+ok 9 - pause cancels a drag, freezes refill and blocks new moves in demo and after death
+  ---
+  duration_ms: 3.8596
+  type: 'test'
+  ...
+# Subtest: drag timeout starts on first swap, never resets on later swaps, and settles only once
+ok 10 - drag timeout starts on first swap, never resets on later swaps, and settles only once
+  ---
+  duration_ms: 2.3543
+  type: 'test'
+  ...
+# Subtest: D1 timeout commits once, cancellation and demo never charge
+ok 11 - D1 timeout commits once, cancellation and demo never charge
+  ---
+  duration_ms: 12.4636
+  type: 'test'
+  ...
+# Subtest: C02 cancelled, accepted empty, duplicate and no pilot
+ok 12 - C02 cancelled, accepted empty, duplicate and no pilot
+  ---
+  duration_ms: 12.2363
+  type: 'test'
+  ...
+# Subtest: C08 R25 eleven completed picks, two independent rewards and rejected stale choices
+ok 13 - C08 R25 eleven completed picks, two independent rewards and rejected stale choices
+  ---
+  duration_ms: 5.8351
+  type: 'test'
+  ...
+# Subtest: C08 identical seven volleys at all speeds, choice freeze and immutable panel
+ok 14 - C08 identical seven volleys at all speeds, choice freeze and immutable panel
+  ---
+  duration_ms: 66.9999
+  type: 'test'
+  ...
+# Subtest: C08 all pilots preserve cascade XP, late release deduplication and board
+ok 15 - C08 all pilots preserve cascade XP, late release deduplication and board
+  ---
+  duration_ms: 22.7113
+  type: 'test'
+  ...
+# Subtest: C06 XP segments, slot cap, fifth manual pick and replay
+ok 16 - C06 XP segments, slot cap, fifth manual pick and replay
+  ---
+  duration_ms: 1.6754
+  type: 'test'
+  ...
+# Subtest: C06 first wave and gravity, multiple periods conserve every color
+ok 17 - C06 first wave and gravity, multiple periods conserve every color
+  ---
+  duration_ms: 3.8909
+  type: 'test'
+  ...
+# Subtest: C05 charge 0-5, pause after third and restart
+ok 18 - C05 charge 0-5, pause after third and restart
+  ---
+  duration_ms: 22.9691
+  type: 'test'
+  ...
+# Subtest: C04 beam lanes, overlap, multi-shot, dead and empty targets
+ok 19 - C04 beam lanes, overlap, multi-shot, dead and empty targets
+  ---
+  duration_ms: 2.0625
+  type: 'test'
+  ...
+# Subtest: R01 counts separate red groups and merges a six-line
+ok 20 - R01 counts separate red groups and merges a six-line
+  ---
+  duration_ms: 0.7885
+  type: 'test'
+  ...
+# Subtest: R11 kills during a cascade defer choices and preserve both XP sources
+ok 21 - R11 kills during a cascade defer choices and preserve both XP sources
+  ---
+  duration_ms: 9.8584
+  type: 'test'
+  ...
+# Subtest: R25 assigns the next hand to the new period when kills cover the fifth pick
+ok 22 - R25 assigns the next hand to the new period when kills cover the fifth pick
+  ---
+  duration_ms: 0.7727
+  type: 'test'
+  ...
+# Subtest: C03 exact first groups ignore subsequent combos
+ok 23 - C03 exact first groups ignore subsequent combos
+  ---
+  duration_ms: 0.6912
+  type: 'test'
+  ...
+# Subtest: three deterministic independent RNG streams
+ok 24 - three deterministic independent RNG streams
+  ---
+  duration_ms: 7.4005
+  type: 'test'
+  ...
+# Subtest: fixed clock gives identical steps for 30/60/120 Hz
+ok 25 - fixed clock gives identical steps for 30/60/120 Hz
+  ---
+  duration_ms: 4.9264
+  type: 'test'
+  ...
+# Subtest: frame catch-up cap, drop accounting and pause/restart reset
+ok 26 - frame catch-up cap, drop accounting and pause/restart reset
+  ---
+  duration_ms: 0.5032
+  type: 'test'
+  ...
+# Subtest: clock scales simulation steps by 1x 1.5x 2x and 3x
+ok 27 - clock scales simulation steps by 1x 1.5x 2x and 3x
+  ---
+  duration_ms: 0.4307
+  type: 'test'
+  ...
+# Subtest: paused clock does not advance even if speed is 3x
+ok 28 - paused clock does not advance even if speed is 3x
+  ---
+  duration_ms: 0.5846
+  type: 'test'
+  ...
+# Subtest: stops catch-up immediately on a modal
+ok 29 - stops catch-up immediately on a modal
+  ---
+  duration_ms: 0.4771
+  type: 'test'
+  ...
+# Subtest: manual turn clamps and volley shifts within legal range
+ok 30 - manual turn clamps and volley shifts within legal range
+  ---
+  duration_ms: 0.8316
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 511.1016

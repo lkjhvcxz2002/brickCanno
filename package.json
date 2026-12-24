@@ -1,0 +1,24 @@
+{
+  "name": "brick-cannon",
+  "version": "0.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "dev:lan": "node tools/serve.mjs --lan",
+    "build:preview": "node tools/build-preview.mjs",
+    "test": "node tools/test.mjs",
+    "test:browser": "node tests/browser-smoke.mjs",
+    "test:p3": "node tests/p3-browser.mjs",
+    "test:audio": "node --test tests/audio.test.mjs && node tests/audio-browser.mjs",
+    "test:audio:stress": "node tests/audio-stress.mjs",
+    "test:audio:acceptance": "node tests/audio-acceptance.mjs",
+    "setup:browser": "playwright install --only-shell chromium"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1"
+  }
+}

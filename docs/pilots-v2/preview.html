@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brick Cannon｜三階段戰場演出</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080913;color:#fff8e5;font-family:system-ui,"Microsoft JhengHei",sans-serif}
+main,footer{width:min(1220px,100%);margin:auto;padding:24px}
+main{background:radial-gradient(ellipse at top right,#261b43,transparent 65%),#0d0e1d}
+header,nav,.identity,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{margin:0 0 22px}.brand{font:italic 900 14px Arial;color:#ffda26;letter-spacing:1.7px}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,3vw,31px);letter-spacing:1px}
+button,a{font:inherit;color:inherit}button{font-weight:700;font-size:14px;cursor:pointer;padding:10px 15px;border:1px solid #554b70;background:#1e1c30;border-radius:5px}
+button[aria-pressed=true]{background:#ffda1b;color:#110b20;border-color:#ffda1b}
+#motion{color:#8cfff0;background:transparent}section{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+article{background:#141524;border:1px solid #393350;border-top:4px solid var(--tone);overflow:hidden}
+.identity{padding:14px 14px 12px;gap:6px}h2{font-size:20px}.name{font-size:13px;font-weight:750;color:var(--tone);letter-spacing:.6px}
+canvas{width:100%;display:block;aspect-ratio:3/4;background:#080a15}
+.hud{height:68px;position:relative;padding:10px 10px 8px 14px;background:linear-gradient(118deg,#100e21 60%,#2f2647 60%);border-block:2px solid #52426c;display:flex;gap:13px;align-items:center}
+.hud>img:first-child{width:40px}.face{position:absolute;bottom:0;right:-2px;width:82px;max-height:80px;object-fit:contain;object-position:bottom}
+b{font-size:16px;color:var(--tone)}.meter{display:flex;margin-top:6px;gap:6px}.meter i{height:6px;background:#484460;width:24px;transform:skew(-18deg)}
+.meter .lit{background:var(--tone);box-shadow:0 0 8px var(--tone)}
+p{color:#e0dbee;font-size:15px;line-height:1.6;padding:14px;min-height:76px}footer{padding-top:16px;color:#b7b3cf;font-size:14px}
+a{color:#99e8ff} small{font-size:13px;font-weight:700;color:#bbb4d1}
+@media(max-width:930px){main{padding:14px}section{gap:10px}.identity{padding:10px}h2{font-size:17px}.face{width:65px}.hud{gap:6px;padding:6px}.hud b{font-size:14px}.hud>img:first-child{width:30px}.meter i{width:18px}button{padding:9px}nav{gap:5px}}
+@media(max-width:760px){section{grid-template-columns:1fr}main{max-width:480px}header{position:sticky;top:0;z-index:2;background:#0d0e1df7;padding:10px 0}h1{font-size:19px}.brand{font-size:11px}button{padding:8px 7px;font-size:13px}nav{gap:4px}.face{width:80px}}
+</style>
+<main>
+<header><div><div class="brand">BRICK CANNON</div><h1>三階段戰場演出</h1></div>
+<nav aria-label="示意畫面切換"><button data-stage="1">一階</button><button data-stage="2">二階</button><button data-stage="3">爆發</button><button data-stage="4">清場後</button><button id="motion">暫停</button></nav></header>
+<section></section>
+</main>
+<footer><span>美術動態示意 · 畫面按鈕僅供預覽，遊戲中由轉珠直接觸發。</span><a href="reference/art.png">查看爆發概念圖 ↗</a></footer>
+<script>
+const roster=[
+ ['R01','緋紅艦長','浮游砲陣列','#ff7857',
+ ['首消紅珠，兩座浮游砲在主砲左右就位。','第二組紅珠讓四座浮游砲展開扇形交叉火力。','第三組紅珠讓八座浮游砲展翼，連續轟炸 8 秒。','火箭留在空中巡航，下一批敵機入場便重新鎖定。'],
+ ['雙砲就位','四砲展開','全面轟炸','巡航待敵']],
+ ['R06','三連星','無限彈幕','#59f4e6',
+ ['首消 3 組點亮一星，2 或 4 組點亮半星。滿一星追加一輪星彈。','滿兩星追加兩輪，星彈命中後多反彈一次。','滿三星解放彈幕 8 秒。連續三手首消 3 組再延長 2 秒，金色星彈預先展開。','彈幕繼續在空場彈跳。時間到，複製星彈一起引爆。'],
+ ['星能 1 / 3','星能 2 / 3','完美三連','星彈留場']],
+ ['R25','自適應 AI','殘骸重組','#61ffb0',
+ ['首消紅、藍兩組，重組兩架友機。顏色可以跨手累積。','天降補上綠色，友機編隊擴張到五架。現在只缺黃色。','天降補齊黃色，直接全面接管。擊破敵機可重組友軍，最多 24 架。','友機列隊待敵，接管結束時集體向上突擊。'],
+ ['火 水','火 水 木','火 水 木 雷','編隊待敵']]
+];
+const boards=roster.map(([id,name,skill,tone])=>{
+ const elem=document.createElement('article');
+ elem.style.setProperty('--tone',tone);
+ elem.innerHTML='<div class="identity"><div><div class="name">'+id+'　'+name+'</div><h2>'+skill+'</h2></div><small></small></div><canvas width="720" height="960" aria-label="'+name+'戰場示意"></canvas><div class="hud"><img alt="" src="assets/png/'+id.toLowerCase()+'-icon.png"><div><b></b><div class="meter"></div></div><img alt="" class="face" src="assets/context/'+id+'.png"></div><p></p>';
+ document.querySelector('section').append(elem);
+ return elem;
+});
+const sprites={},sources=["r01-pod","r01-armed","r01-rocket","r01-plume","r01-impact","r06-star","r06-gold","r06-copy","r06-streak","r06-reflect","r06-nova","r25-fire","r25-bolt-0","r25-ice","r25-bolt-1","r25-split","r25-bolt-2","r25-arc","r25-bolt-3","r25-rebuild","r25-scrap","r25-launch","r25-link","r01-icon","r06-icon","r25-icon"];
+const colors=['#ff624b','#64cfff','#73fa69','#ffd528'];
+const load=async(id,path)=>{
+ const image=new Image();image.src=path;await image.decode();sprites[id]=image;
+};
+let phase=3,time=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const movement=document.querySelector('#motion');
+function setMotion(){movement.textContent=paused?'播放':'暫停'}
+movement.onclick=()=>{paused=!paused;setMotion()};
+setMotion();
+function select(n){
+ phase=n;time=0;
+ document.querySelectorAll('[data-stage]').forEach(btn=>btn.setAttribute('aria-pressed',String(+btn.dataset.stage===n)));
+ boards.forEach((board,i)=>{
+   const info=roster[i],level=Math.min(n,3);
+   board.querySelector('b').textContent=info[5][n-1];
+   board.querySelector('p').textContent=info[4][n-1];
+   board.querySelector('small').textContent=['一階','二階','爆發','清場後'][n-1];
+   board.querySelector('.meter').innerHTML=Array.from({length:i===2?4:3},(_,j)=>'<i class="'+(j<level+(i===2?1:0)?'lit':'')+'" style="--tone:'+(i===2?colors[j]:info[3])+'"></i>').join('');
+ });
+ if(window.ready)draw();
+}
+document.querySelectorAll('[data-stage]').forEach(btn=>btn.onclick=()=>select(+btn.dataset.stage));
+const wrap=x=>x-Math.floor(x), ping=x=>1-Math.abs(2*wrap(x)-1);
+let c;
+function sprite(id,x,y,w,h=w,angle=0,alpha=1,anchor=.5){
+ c.save();c.translate(x,y);c.rotate(angle);c.globalAlpha=alpha;c.drawImage(sprites[id],-w/2,-h*anchor,w,h);c.restore();
+}
+function line(x,y,endX,endY,width,color){
+ c.beginPath();c.moveTo(x,y);c.lineTo(endX,endY);c.strokeStyle=color;c.lineWidth=width;c.stroke();
+}
+function arena(){
+ c.fillStyle='#070915';c.fillRect(0,0,720,960);
+ for(let i=1;i<165;i++){
+  const x=(i*3491)%720,y=(i*i*97+i*673+time*8)%960;
+  c.fillStyle=i%5?'#41466a':'#986cb2';c.fillRect(x,y,i%3+1,i%3+1);
+ }
+ for(let i=1;i<9;i++)line(i*80,0,i*80,880,1,'#1b1930');
+ for(let i=0;i<9;i++)line(i*80+2,8,i*80+78,8,5,'#765197');
+ if(phase===4)return;
+ const rows=phase===3?4:6;
+ for(let i=0;i<rows*9;i++){
+  if(i>14 && ((i*13)%7<2 || i>32 && i%3))continue;
+  const x=40+i%9*80,y=65+Math.floor(i/9)*51+Math.sin(i%9*7)*9;
+  sprite('hull-1',x,y,77,43);
+  c.font='italic 900 23px Arial';c.textAlign='center';c.fillStyle='#fff6da';
+  c.fillText(String(73-(i*3)%68),x,y+14);
+ }
+}
+function base(){
+ c.setLineDash([22,10]);line(0,880,720,880,4,'#ff4261');c.setLineDash([]);
+ line(0,951,720,951,12,'#714c95');
+ sprite('normal-base',360,902,142,112);
+ sprite('normal-barrel',360,892,60,48,-Math.PI/2);
+}
+
+function captain(){
+ const num=[0,2,4,8,8][phase];
+ for(let i=0;i<num;i++){
+  const j=Math.floor(i/2),side=i%2?1:-1;
+  const x=360+side*(78+j*74),y=809-j*47+Math.sin(i*2+time*3)*5;
+  sprite(phase>2?'r01-armed':'r01-pod',x,y,phase>2?74:68,72,-side*.23);
+  const count=phase>=3?3:1;
+  for(let k=0;k<count;k++){
+   const f=wrap((time*.66+i*.137+k/count)+.24);
+   const dest=40+80*((i*5+k*4+2)%9);
+   const pos=u=>phase===4?[360+Math.sin(u*6.283+i*4)*(145+j*53),395+Math.cos(u*6.283+i*4)*(100+j*54)+k*60]:
+   [x+(dest-x)*u+side*24*Math.sin(u*Math.PI),y-43+(210-y)*u];
+   const [px,py]=pos(f),[nextX,nextY]=pos(f+.01);
+   const angle=Math.atan2(nextX-px,py-nextY);
+   const size=phase>2?44:52;
+   sprite('r01-plume',px-14*Math.sin(angle),py+14*Math.cos(angle),54,78,angle,.93,0);
+   sprite('r01-rocket',px,py,size,size,angle);
+   if(phase!==4&&f>.85)sprite('r01-impact',dest,165,65+(f-.85)*450,90,0,(1-f)/.15);
+  }
+ }
+}
+function stars(){
+ const number=[0,1,2,43,58][phase];
+ for(let i=0;i<number;i++){
+  const speed=.29+(i%5)*.034;
+  const u=.14+i*.687+time*speed;
+  const v=.27+i*.421+time*.27;
+  const dx=wrap(u)<.5?1:-1,dy=wrap(v)<.5?1:-1;
+  const x=phase<3?360+Math.sin(time*4+i*2)*75:23+ping(u)*674;
+  const y=phase<3?790-wrap(.5+i*.32+time*.95)*530:154+ping(v)*675;
+  const angle=phase<3?0:Math.atan2(dx*speed,-dy*.27);
+  const scale=phase<3?1.08:i%6?.64:1.05;
+  sprite('r06-streak',x,y,scale*53,scale*129,angle,.85,.02);
+  sprite(phase<3?'r06-star':i%6?'r06-copy':'r06-gold',x,y,scale*51,scale*51,angle);
+  if(phase>=3&&(x<39||x>681))sprite('r06-reflect',x<39?14:706,y,65);
+ }
+ for(let j=0;j<Math.min(phase,3);j++)sprite(phase<3?'r06-star':'r06-gold',321+j*39,835,36);
+}
+function fleet(){
+ const kinds=['fire','ice','split','arc'];
+ const total=[0,2,5,18,24][phase];
+ for(let i=0;i<total;i++){
+  const groups=phase===1?2:phase===2?5:6;
+  const col=i%groups,row=Math.floor(i/groups);
+  const x=360+(col-(groups-1)/2)*(phase===1?176:106)+Math.sin(i+time*1.6)*12;
+  const y=phase>2?766-row*113-Math.abs(2.5-col)*33+Math.sin(i*3+time*2)*11:700-Math.abs(x-360)*.45+15*Math.cos(time*2+i);
+  const k=i%Math.min(4,phase+1);
+  if(phase!==4){
+   const dest=40+(i*7+3)%9*80;
+   const f=wrap(i*.187+time*.92+.5),px=x+(dest-x)*f,py=y+(195-y)*f;
+   const a=Math.atan2(dest-x,y-195);
+   if(f>.93)sprite('r25-link',dest,195,75);
+   line(px,py,px-Math.sin(a)*60,py+Math.cos(a)*60,3,colors[k]);
+   sprite('r25-bolt-'+k,px,py,23,40,a);
+  }
+  sprite('r25-launch',x,y+10,36,62,0,.75,.04);
+  if(phase===3&&i>=14){
+    sprite('r25-scrap',x,y,98,98,time*2+i);
+    sprite('r25-rebuild',x,y,73);
+  }else sprite('r25-'+kinds[k],x,y,69);
+ }
+}
+function draw(){
+ boards.forEach((board,i)=>{
+   c=board.querySelector('canvas').getContext('2d');
+   arena();[captain,stars,fleet][i]();base();
+ });
+}
+async function start(){
+ await Promise.all([...sources.map(id=>load(id,'assets/png/'+id+'.png')),
+ ...['hull-1','normal-base','normal-barrel'].map(id=>load(id,'assets/context/'+id+'.png')),
+ ...Array.from(document.images,img=>img.decode())]);
+ window.ready=true;select(3);
+ let previous=performance.now();
+ function frame(now){
+   if(!paused){time+=Math.min(.05,(now-previous)/1000);draw()}
+   previous=now;
+   requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+}
+start();
+</script>
+</html>

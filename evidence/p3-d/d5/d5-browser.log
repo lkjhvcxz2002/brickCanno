@@ -1,0 +1,13 @@
+PASS D5 7 upgrades {
+  phase: 'running',
+  level: 8,
+  xp: 151.16725919200002,
+  nextXp: 159,
+  serial: 1,
+  combo: 15,
+  earned: 448.167259192,
+  title: '15',
+  amount: '+448.17 XP',
+  meter: 151.16725919200002,
+  lit: true
+}

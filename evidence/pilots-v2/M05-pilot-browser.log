@@ -1,0 +1,11 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 4000ms exceeded.
+    at C:\self\brick-cannon\tests\pilot-browser.mjs:34:20 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.4

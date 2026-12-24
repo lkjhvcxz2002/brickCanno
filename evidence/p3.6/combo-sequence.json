@@ -1,0 +1,107 @@
+{
+  "phases": [
+    {
+      "phase": "clear",
+      "combo": "1",
+      "gain": "+3 XP",
+      "total": "累計 +3 XP",
+      "burst": 3,
+      "removed": 0,
+      "drops": []
+    },
+    {
+      "phase": "clear",
+      "combo": "2",
+      "gain": "+3 XP",
+      "total": "累計 +6 XP",
+      "burst": 3,
+      "removed": 3,
+      "drops": []
+    },
+    {
+      "phase": "clear",
+      "combo": "3",
+      "gain": "+3 XP",
+      "total": "累計 +9 XP",
+      "burst": 3,
+      "removed": 6,
+      "drops": []
+    },
+    {
+      "phase": "clear",
+      "combo": "4",
+      "gain": "+3.99 XP",
+      "total": "累計 +12.99 XP",
+      "burst": 3,
+      "removed": 9,
+      "drops": []
+    },
+    {
+      "phase": "fall",
+      "combo": "4",
+      "gain": "+3.99 XP",
+      "total": "累計 +12.99 XP",
+      "burst": 0,
+      "removed": 0,
+      "drops": [
+        "-200cqh",
+        "-200cqh",
+        "-200cqh",
+        "-300cqh",
+        "-300cqh",
+        "-200cqh",
+        "-200cqh",
+        "-200cqh",
+        "-300cqh",
+        "-300cqh",
+        "-300cqh",
+        "-300cqh",
+        "-300cqh",
+        "-300cqh"
+      ]
+    },
+    {
+      "phase": "clear",
+      "combo": "5",
+      "gain": "+5.31 XP",
+      "total": "累計 +18.3 XP",
+      "burst": 3,
+      "removed": 0,
+      "drops": []
+    },
+    {
+      "phase": "clear",
+      "combo": "6",
+      "gain": "+7.06 XP",
+      "total": "累計 +25.35 XP",
+      "burst": 3,
+      "removed": 3,
+      "drops": []
+    },
+    {
+      "phase": "fall",
+      "combo": "6",
+      "gain": "+7.06 XP",
+      "total": "累計 +25.35 XP",
+      "burst": 0,
+      "removed": 0,
+      "drops": [
+        "-100cqh",
+        "-100cqh",
+        "-100cqh",
+        "-300cqh",
+        "-300cqh",
+        "-300cqh",
+        "-300cqh"
+      ]
+    }
+  ],
+  "sounds": [
+    1,
+    1.0594631433486938,
+    1.1224620342254639,
+    1.1892070770263672,
+    1.2599210739135742,
+    1.3348398208618164
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "duration": 60,
+  "browser": "161.0.8219.4",
+  "rows": [
+    {
+      "elapsedMs": 60047.19999998808,
+      "phase": "running",
+      "tick": 21052,
+      "simSeconds": 175.43333333333334,
+      "dropsMs": 4755.5333333333365,
+      "kills": 427,
+      "damage": 216343.70624997735,
+      "mainShots": 7024,
+      "subShots": 13944,
+      "turretShots": 0,
+      "fps": 31.941539322406054,
+      "frame": {
+        "count": 1918,
+        "p95": 83.30000000000109,
+        "max": 200,
+        "over100": 56
+      },
+      "work": {
+        "count": 1919,
+        "p95": 59.39999997615814,
+        "max": 174.89999997615814,
+        "over100": 27
+      },
+      "voices": {
+        "peak": 0,
+        "dropped": 0,
+        "played": 0,
+        "active": 0
+      },
+      "meter": {
+        "peak": 0,
+        "samples": 5701632,
+        "clipped": 0
+      },
+      "audioState": "running",
+      "sampleRate": 48000,
+      "afterPause": {
+        "peak": 0,
+        "dropped": 0,
+        "played": 0,
+        "active": 0
+      },
+      "scheduledVoicePeak": 0,
+      "label": "stars-3x-muted",
+      "preset": "stars",
+      "speed": 3,
+      "muted": true,
+      "errors": [],
+      "peakDbfs": null,
+      "passed": true
+    }
+  ]
+}

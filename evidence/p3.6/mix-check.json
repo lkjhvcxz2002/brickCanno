@@ -1,0 +1,14 @@
+{
+  "crowded": {
+    "peak": 1,
+    "dropped": 99,
+    "played": 1,
+    "active": 1
+  },
+  "stopped": {
+    "peak": 1,
+    "dropped": 99,
+    "played": 1,
+    "active": 0
+  }
+}

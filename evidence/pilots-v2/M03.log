@@ -1,0 +1,316 @@
+TAP version 13
+# Subtest: lightning jumps nearest, uses ID to break ties, never revisits, and continues after a kill
+ok 1 - lightning jumps nearest, uses ID to break ties, never revisits, and continues after a kill
+  ---
+  duration_ms: 20.3669
+  type: 'test'
+  ...
+# Subtest: overload counts independently and uses the third hit direct damage, then resets
+ok 2 - overload counts independently and uses the third hit direct damage, then resets
+  ---
+  duration_ms: 2.8649
+  type: 'test'
+  ...
+# Subtest: lethal direct hit still starts lightning; indirect damage scores once without chaining blast or frost
+ok 3 - lethal direct hit still starts lightning; indirect damage scores once without chaining blast or frost
+  ---
+  duration_ms: 10.5583
+  type: 'test'
+  ...
+# Subtest: frost slows for 240 ticks, third hit freezes for 120, and queues following bricks
+ok 4 - frost slows for 240 ticks, third hit freezes for 120, and queues following bricks
+  ---
+  duration_ms: 19.3933
+  type: 'test'
+  ...
+# Subtest: shatter uses the old frozen state, boosts derived damage, and never triggers on sub-shot
+ok 5 - shatter uses the old frozen state, boosts derived damage, and never triggers on sub-shot
+  ---
+  duration_ms: 2.0514
+  type: 'test'
+  ...
+# Subtest: special cards enforce prerequisites and shot ranks snapshot before later upgrades
+ok 6 - special cards enforce prerequisites and shot ranks snapshot before later upgrades
+  ---
+  duration_ms: 2.2016
+  type: 'test'
+  ...
+# Subtest: nova requires both ranks, retains source slot and only appears once
+ok 7 - nova requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 25.3933
+  type: 'test'
+  ...
+# Subtest: plasma requires both ranks, retains source slot and only appears once
+ok 8 - plasma requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 4.2257
+  type: 'test'
+  ...
+# Subtest: fission requires both ranks, retains source slot and only appears once
+ok 9 - fission requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 2.2536
+  type: 'test'
+  ...
+# Subtest: nova freezes only surviving direct explosion victims, never extends freeze or spreads through chain
+ok 10 - nova freezes only surviving direct explosion victims, never extends freeze or spreads through chain
+  ---
+  duration_ms: 15.6571
+  type: 'test'
+  ...
+# Subtest: plasma pulses at 30-tick intervals, picks nearest by ID and uses launch panel damage without overload
+ok 11 - plasma pulses at 30-tick intervals, picks nearest by ID and uses launch panel damage without overload
+  ---
+  duration_ms: 6.9808
+  type: 'test'
+  ...
+# Subtest: nuclear fission adds four 25% children to normal split once even on lethal direct hit
+ok 12 - nuclear fission adds four 25% children to normal split once even on lethal direct hit
+  ---
+  duration_ms: 3.5639
+  type: 'test'
+  ...
+# Subtest: evolved shots keep source max-rank effects and offer cards stay slot-free
+ok 13 - evolved shots keep source max-rank effects and offer cards stay slot-free
+  ---
+  duration_ms: 1.8344
+  type: 'test'
+  ...
+# Subtest: plasma pulses only from living main shots and leaves source lightning intact
+ok 14 - plasma pulses only from living main shots and leaves source lightning intact
+  ---
+  duration_ms: 3.6118
+  type: 'test'
+  ...
+# Subtest: UI displays the evolution name in the same occupied slot
+ok 15 - UI displays the evolution name in the same occupied slot
+  ---
+  duration_ms: 51.498
+  type: 'test'
+  ...
+# Subtest: direct hit budget 0/0
+ok 16 - direct hit budget 0/0
+  ---
+  duration_ms: 8.0308
+  type: 'test'
+  ...
+# Subtest: direct hit budget 0/1
+ok 17 - direct hit budget 0/1
+  ---
+  duration_ms: 3.6878
+  type: 'test'
+  ...
+# Subtest: direct hit budget 1/0
+ok 18 - direct hit budget 1/0
+  ---
+  duration_ms: 0.7386
+  type: 'test'
+  ...
+# Subtest: direct hit budget 1/1
+ok 19 - direct hit budget 1/1
+  ---
+  duration_ms: 1.7479
+  type: 'test'
+  ...
+# Subtest: destroyed brick still reflects and effective damage is capped
+ok 20 - destroyed brick still reflects and effective damage is capped
+  ---
+  duration_ms: 1.2673
+  type: 'test'
+  ...
+# Subtest: high-speed thin brick cannot be tunneled through
+ok 21 - high-speed thin brick cannot be tunneled through
+  ---
+  duration_ms: 0.4416
+  type: 'test'
+  ...
+# Subtest: a slow piercing bullet does not damage while still overlapping
+ok 22 - a slow piercing bullet does not damage while still overlapping
+  ---
+  duration_ms: 1.5533
+  type: 'test'
+  ...
+# Subtest: rounded corners: reject broad-phase-only path and find real circular normal
+ok 23 - rounded corners: reject broad-phase-only path and find real circular normal
+  ---
+  duration_ms: 0.8822
+  type: 'test'
+  ...
+# Subtest: wall corner reflects both axes without spending budget
+ok 24 - wall corner reflects both axes without spending budget
+  ---
+  duration_ms: 1.4062
+  type: 'test'
+  ...
+# Subtest: first floor reflection raises shallow angles; later floor reflection mirrors
+ok 25 - first floor reflection raises shallow angles; later floor reflection mirrors
+  ---
+  duration_ms: 2.0878
+  type: 'test'
+  ...
+# Subtest: free ceiling and side walls; lifetime ends at step 720
+ok 26 - free ceiling and side walls; lifetime ends at step 720
+  ---
+  duration_ms: 5.3707
+  type: 'test'
+  ...
+# Subtest: same-time brick contacts are resolved by ascending ID
+ok 27 - same-time brick contacts are resolved by ascending ID
+  ---
+  duration_ms: 1.4295
+  type: 'test'
+  ...
+# Subtest: D1 timeout commits once, cancellation and demo never charge
+ok 28 - D1 timeout commits once, cancellation and demo never charge
+  ---
+  duration_ms: 15.6262
+  type: 'test'
+  ...
+# Subtest: A1–2 captain charges, waits, launches exactly 128 and reacquires
+ok 29 - A1–2 captain charges, waits, launches exactly 128 and reacquires
+  ---
+  duration_ms: 66.0576
+  type: 'test'
+  ...
+# Subtest: B1–4 full stars, extension, pause, capped copies and TTL restoration
+ok 30 - B1–4 full stars, extension, pause, capped copies and TTL restoration
+  ---
+  duration_ms: 288.7222
+  type: 'test'
+  ...
+# Subtest: B2–3 half stars retain progress through misses, ordinary opening
+ok 31 - B2–3 half stars retain progress through misses, ordinary opening
+  ---
+  duration_ms: 1.7097
+  type: 'test'
+  ...
+# Subtest: C02 cancelled, accepted empty, duplicate and no pilot
+ok 32 - C02 cancelled, accepted empty, duplicate and no pilot
+  ---
+  duration_ms: 23.7753
+  type: 'test'
+  ...
+# Subtest: C08 R25 eleven completed picks, two independent rewards and rejected stale choices
+ok 33 - C08 R25 eleven completed picks, two independent rewards and rejected stale choices
+  ---
+  duration_ms: 15.0847
+  type: 'test'
+  ...
+# Subtest: C08 identical seven volleys at all speeds, choice freeze and immutable panel
+ok 34 - C08 identical seven volleys at all speeds, choice freeze and immutable panel
+  ---
+  duration_ms: 173.4972
+  type: 'test'
+  ...
+# Subtest: C08 all pilots preserve cascade XP, late release deduplication and board
+ok 35 - C08 all pilots preserve cascade XP, late release deduplication and board
+  ---
+  duration_ms: 63.8685
+  type: 'test'
+  ...
+# Subtest: C06 XP segments, slot cap, fifth manual pick and replay
+ok 36 - C06 XP segments, slot cap, fifth manual pick and replay
+  ---
+  duration_ms: 4.812
+  type: 'test'
+  ...
+# Subtest: C06 first wave and gravity, multiple periods conserve every color
+ok 37 - C06 first wave and gravity, multiple periods conserve every color
+  ---
+  duration_ms: 8.6296
+  type: 'test'
+  ...
+# Subtest: C05 charge 0-5, pause after third and restart
+ok 38 - C05 charge 0-5, pause after third and restart
+  ---
+  duration_ms: 61.5956
+  type: 'test'
+  ...
+# Subtest: C04 beam lanes, overlap, multi-shot, dead and empty targets
+ok 39 - C04 beam lanes, overlap, multi-shot, dead and empty targets
+  ---
+  duration_ms: 3.6572
+  type: 'test'
+  ...
+# Subtest: R01 counts separate red groups and merges a six-line
+ok 40 - R01 counts separate red groups and merges a six-line
+  ---
+  duration_ms: 1.5751
+  type: 'test'
+  ...
+# Subtest: R11 kills during a cascade defer choices and preserve both XP sources
+ok 41 - R11 kills during a cascade defer choices and preserve both XP sources
+  ---
+  duration_ms: 14.5283
+  type: 'test'
+  ...
+# Subtest: R25 assigns the next hand to the new period when kills cover the fifth pick
+ok 42 - R25 assigns the next hand to the new period when kills cover the fifth pick
+  ---
+  duration_ms: 0.7418
+  type: 'test'
+  ...
+# Subtest: C03 exact first groups ignore subsequent combos
+ok 43 - C03 exact first groups ignore subsequent combos
+  ---
+  duration_ms: 0.9305
+  type: 'test'
+  ...
+# Subtest: split creates two 35% children once, with source contact, root ID and 240-tick lifetime
+ok 44 - split creates two 35% children once, with source contact, root ID and 240-tick lifetime
+  ---
+  duration_ms: 43.351
+  type: 'test'
+  ...
+# Subtest: split happens on lethal hit; injected child effects cannot create more children
+ok 45 - split happens on lethal hit; injected child effects cannot create more children
+  ---
+  duration_ms: 2.6328
+  type: 'test'
+  ...
+# Subtest: momentum applies only after brick bounce, not pierce or boundary
+ok 46 - momentum applies only after brick bounce, not pierce or boundary
+  ---
+  duration_ms: 4.3706
+  type: 'test'
+  ...
+# Subtest: acceleration multiplies on brick reflection and caps at triple launch speed
+ok 47 - acceleration multiplies on brick reflection and caps at triple launch speed
+  ---
+  duration_ms: 2.091
+  type: 'test'
+  ...
+# Subtest: aim uses nearest other brick with stable ID and never turns into the original surface
+ok 48 - aim uses nearest other brick with stable ID and never turns into the original surface
+  ---
+  duration_ms: 1.7689
+  type: 'test'
+  ...
+# Subtest: heavy and fifth-volley charge combine; entire volley receives same snapshot
+ok 49 - heavy and fifth-volley charge combine; entire volley receives same snapshot
+  ---
+  duration_ms: 21.1582
+  type: 'test'
+  ...
+# Subtest: turrets fire independently each second at lowest brick, pause and reset cleanly
+ok 50 - turrets fire independently each second at lowest brick, pause and reset cleanly
+  ---
+  duration_ms: 22.9622
+  type: 'test'
+  ...
+# Subtest: all seven cards are special, cap at documented ranks and occupy one slot each
+ok 51 - all seven cards are special, cap at documented ranks and occupy one slot each
+  ---
+  duration_ms: 4.1999
+  type: 'test'
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 984.6029

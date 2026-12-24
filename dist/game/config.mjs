@@ -1,0 +1,13 @@
+export const FIELD = Object.freeze({ width: 720, height: 960, deathY: 880, cannonX: 360, cannonY: 920, muzzle: 32, columns: 9, columnWidth: 80, brickWidth: 76, brickHeight: 36, brickGap: 4 });
+export const HZ = 120;
+export const DT = 1 / HZ;
+export const STEP_MS = 1000 / HZ;
+export const MAX_STEPS_PER_FRAME = 36;
+export const GAME_SPEEDS = Object.freeze([1, 1.5, 2, 3]);
+export const MAX_COLLISIONS = 16;
+export const SLOT_LIMIT = 3;
+export const TURN_SPEED = 67;
+export const BASE = Object.freeze({ count: 1, damage: 7, radius: 6, speed: 720, pierce: 0, bounce: 0, lifetime: 6, cd: 1 });
+export const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
+export const xpForLevel = level => 3 * (level < 5 ? 3 + 2 * (level - 1) : 11 + 14 * (level - 5));
+export const XP_PER_KILL = 1;

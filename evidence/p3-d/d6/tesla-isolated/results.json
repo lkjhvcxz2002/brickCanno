@@ -1,0 +1,58 @@
+{
+  "duration": 60,
+  "browser": "161.0.8219.4",
+  "rows": [
+    {
+      "elapsedMs": 60047.39999997616,
+      "phase": "running",
+      "tick": 20958,
+      "simSeconds": 174.65,
+      "dropsMs": 5642.799999999989,
+      "kills": 1651,
+      "damage": 825500.0000014788,
+      "mainShots": 34940,
+      "subShots": 0,
+      "turretShots": 0,
+      "fps": 34.38949896249996,
+      "frame": {
+        "count": 2065,
+        "p95": 50,
+        "max": 416.6999999999998,
+        "over100": 22
+      },
+      "work": {
+        "count": 2066,
+        "p95": 33.30000001192093,
+        "max": 388,
+        "over100": 19
+      },
+      "voices": {
+        "peak": 14,
+        "dropped": 37754,
+        "played": 3928,
+        "active": 5
+      },
+      "meter": {
+        "peak": 0.5091543793678284,
+        "samples": 5685248,
+        "clipped": 0
+      },
+      "audioState": "running",
+      "sampleRate": 48000,
+      "afterPause": {
+        "peak": 14,
+        "dropped": 37754,
+        "played": 3929,
+        "active": 0
+      },
+      "scheduledVoicePeak": 14,
+      "label": "tesla-3x-audio",
+      "preset": "tesla",
+      "speed": 3,
+      "muted": false,
+      "errors": [],
+      "peakDbfs": -5.863010328034859,
+      "passed": true
+    }
+  ]
+}

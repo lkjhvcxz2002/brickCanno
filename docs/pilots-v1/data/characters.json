@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "volleyGapSeconds": 0.12,
+  "characters": {
+    "R01": {
+      "id": "R01",
+      "passive": "redVolley",
+      "params": {
+        "limit": 3,
+        "minBlast": 1,
+        "wideAt": 2,
+        "radiusMultiplier": 2
+      },
+      "accent": "#FF7157",
+      "portrait": "assets/portraits/R01.png",
+      "icon": "assets/icons/R01.svg"
+    },
+    "R06": {
+      "id": "R06",
+      "passive": "perfectThree",
+      "params": {
+        "target": 3,
+        "cycle": 3,
+        "finisher": 3
+      },
+      "accent": "#53EDDC",
+      "portrait": "assets/portraits/R06.png",
+      "icon": "assets/icons/R06.svg"
+    },
+    "R11": {
+      "id": "R11",
+      "passive": "orbitalBeam",
+      "params": {
+        "maxBeams": 3,
+        "multiplier": 1.5,
+        "priority": "leftmost",
+        "lanes": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ]
+        ]
+      },
+      "accent": "#8FC9FF",
+      "portrait": "assets/portraits/R11.png",
+      "icon": "assets/icons/R11.svg"
+    },
+    "R16": {
+      "id": "R16",
+      "passive": "storeAndRelease",
+      "params": {
+        "cap": 5,
+        "rounds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ]
+      },
+      "accent": "#FFBC42",
+      "portrait": "assets/portraits/R16.png",
+      "icon": "assets/icons/R16.svg"
+    },
+    "R25": {
+      "id": "R25",
+      "passive": "evolution",
+      "params": {
+        "interval": 5,
+        "tieOrder": [
+          "red",
+          "blue",
+          "yellow",
+          "green"
+        ],
+        "paths": {
+          "red": [
+            "blast",
+            "chain"
+          ],
+          "blue": [
+            "frost",
+            "shatter"
+          ],
+          "yellow": [
+            "lightning",
+            "overload"
+          ],
+          "green": [
+            "split",
+            "fission"
+          ]
+        }
+      },
+      "accent": "#95EF74",
+      "portrait": "assets/portraits/R25.png",
+      "icon": "assets/icons/R25.svg"
+    }
+  }
+}

@@ -1,0 +1,250 @@
+TAP version 13
+# Subtest: blast still fires after lethal direct hit; capped damage, unique kills and chain depth
+ok 1 - blast still fires after lethal direct hit; capped damage, unique kills and chain depth
+  ---
+  duration_ms: 14.346
+  type: 'test'
+  ...
+# Subtest: blast deals 40 to each neighbor in radius and never hits its own center
+ok 2 - blast deals 40 to each neighbor in radius and never hits its own center
+  ---
+  duration_ms: 1.3405
+  type: 'test'
+  ...
+# Subtest: burn refreshes stronger value, ticks four times, and freezes during pause
+ok 3 - burn refreshes stronger value, ticks four times, and freezes during pause
+  ---
+  duration_ms: 5.6492
+  type: 'test'
+  ...
+# Subtest: burn kills once, cannot chain, and a sub-shot never triggers effects
+ok 4 - burn kills once, cannot chain, and a sub-shot never triggers effects
+  ---
+  duration_ms: 0.8847
+  type: 'test'
+  ...
+# Subtest: special cards snapshot at launch and multishot gives only 25% nominal volley increase
+ok 5 - special cards snapshot at launch and multishot gives only 25% nominal volley increase
+  ---
+  duration_ms: 1.3737
+  type: 'test'
+  ...
+# Subtest: direct hit budget 0/0
+ok 6 - direct hit budget 0/0
+  ---
+  duration_ms: 4.6905
+  type: 'test'
+  ...
+# Subtest: direct hit budget 0/1
+ok 7 - direct hit budget 0/1
+  ---
+  duration_ms: 2.8146
+  type: 'test'
+  ...
+# Subtest: direct hit budget 1/0
+ok 8 - direct hit budget 1/0
+  ---
+  duration_ms: 0.472
+  type: 'test'
+  ...
+# Subtest: direct hit budget 1/1
+ok 9 - direct hit budget 1/1
+  ---
+  duration_ms: 1.0209
+  type: 'test'
+  ...
+# Subtest: destroyed brick still reflects and effective damage is capped
+ok 10 - destroyed brick still reflects and effective damage is capped
+  ---
+  duration_ms: 0.7877
+  type: 'test'
+  ...
+# Subtest: high-speed thin brick cannot be tunneled through
+ok 11 - high-speed thin brick cannot be tunneled through
+  ---
+  duration_ms: 0.2703
+  type: 'test'
+  ...
+# Subtest: a slow piercing bullet does not damage while still overlapping
+ok 12 - a slow piercing bullet does not damage while still overlapping
+  ---
+  duration_ms: 0.45
+  type: 'test'
+  ...
+# Subtest: rounded corners: reject broad-phase-only path and find real circular normal
+ok 13 - rounded corners: reject broad-phase-only path and find real circular normal
+  ---
+  duration_ms: 0.2525
+  type: 'test'
+  ...
+# Subtest: wall corner reflects both axes without spending budget
+ok 14 - wall corner reflects both axes without spending budget
+  ---
+  duration_ms: 0.4636
+  type: 'test'
+  ...
+# Subtest: first floor reflection raises shallow angles; later floor reflection mirrors
+ok 15 - first floor reflection raises shallow angles; later floor reflection mirrors
+  ---
+  duration_ms: 0.6576
+  type: 'test'
+  ...
+# Subtest: free ceiling and side walls; lifetime ends at step 720
+ok 16 - free ceiling and side walls; lifetime ends at step 720
+  ---
+  duration_ms: 1.7697
+  type: 'test'
+  ...
+# Subtest: same-time brick contacts are resolved by ascending ID
+ok 17 - same-time brick contacts are resolved by ascending ID
+  ---
+  duration_ms: 0.8632
+  type: 'test'
+  ...
+# Subtest: D1 timeout commits once, cancellation and demo never charge
+ok 18 - D1 timeout commits once, cancellation and demo never charge
+  ---
+  duration_ms: 11.0961
+  type: 'test'
+  ...
+# Subtest: A1–2 captain charges, waits, launches exactly 128 and reacquires
+ok 19 - A1–2 captain charges, waits, launches exactly 128 and reacquires
+  ---
+  duration_ms: 37.5191
+  type: 'test'
+  ...
+# Subtest: C02 cancelled, accepted empty, duplicate and no pilot
+ok 20 - C02 cancelled, accepted empty, duplicate and no pilot
+  ---
+  duration_ms: 14.4686
+  type: 'test'
+  ...
+# Subtest: C08 R25 eleven completed picks, two independent rewards and rejected stale choices
+ok 21 - C08 R25 eleven completed picks, two independent rewards and rejected stale choices
+  ---
+  duration_ms: 7.5702
+  type: 'test'
+  ...
+# Subtest: C08 identical seven volleys at all speeds, choice freeze and immutable panel
+ok 22 - C08 identical seven volleys at all speeds, choice freeze and immutable panel
+  ---
+  duration_ms: 85.3847
+  type: 'test'
+  ...
+# Subtest: C08 all pilots preserve cascade XP, late release deduplication and board
+ok 23 - C08 all pilots preserve cascade XP, late release deduplication and board
+  ---
+  duration_ms: 24.5117
+  type: 'test'
+  ...
+# Subtest: C06 XP segments, slot cap, fifth manual pick and replay
+ok 24 - C06 XP segments, slot cap, fifth manual pick and replay
+  ---
+  duration_ms: 1.7606
+  type: 'test'
+  ...
+# Subtest: C06 first wave and gravity, multiple periods conserve every color
+ok 25 - C06 first wave and gravity, multiple periods conserve every color
+  ---
+  duration_ms: 4.5375
+  type: 'test'
+  ...
+# Subtest: C05 charge 0-5, pause after third and restart
+ok 26 - C05 charge 0-5, pause after third and restart
+  ---
+  duration_ms: 22.7887
+  type: 'test'
+  ...
+# Subtest: C04 beam lanes, overlap, multi-shot, dead and empty targets
+ok 27 - C04 beam lanes, overlap, multi-shot, dead and empty targets
+  ---
+  duration_ms: 1.8148
+  type: 'test'
+  ...
+# Subtest: R01 counts separate red groups and merges a six-line
+ok 28 - R01 counts separate red groups and merges a six-line
+  ---
+  duration_ms: 0.9133
+  type: 'test'
+  ...
+# Subtest: R11 kills during a cascade defer choices and preserve both XP sources
+ok 29 - R11 kills during a cascade defer choices and preserve both XP sources
+  ---
+  duration_ms: 10.3706
+  type: 'test'
+  ...
+# Subtest: R25 assigns the next hand to the new period when kills cover the fifth pick
+ok 30 - R25 assigns the next hand to the new period when kills cover the fifth pick
+  ---
+  duration_ms: 0.553
+  type: 'test'
+  ...
+# Subtest: C03 exact first groups ignore subsequent combos
+ok 31 - C03 exact first groups ignore subsequent combos
+  ---
+  duration_ms: 0.4856
+  type: 'test'
+  ...
+# Subtest: initial rows stay normal and special kinds unlock at 30/60/90 seconds
+ok 32 - initial rows stay normal and special kinds unlock at 30/60/90 seconds
+  ---
+  duration_ms: 6.4088
+  type: 'test'
+  ...
+# Subtest: after 30 seconds new bricks are special about 20 percent of the time and split evenly
+ok 33 - after 30 seconds new bricks are special about 20 percent of the time and split evenly
+  ---
+  duration_ms: 5.9439
+  type: 'test'
+  ...
+# Subtest: enhanced bricks have triple HP and gold kills grant one XP
+ok 34 - enhanced bricks have triple HP and gold kills grant one XP
+  ---
+  duration_ms: 6.0085
+  type: 'test'
+  ...
+# Subtest: armor reduces each damage instance by 3 and never below 1
+ok 35 - armor reduces each damage instance by 3 and never below 1
+  ---
+  duration_ms: 1.843
+  type: 'test'
+  ...
+# Subtest: shield blocks three direct hits without effects, then the fourth hit damages
+ok 36 - shield blocks three direct hits without effects, then the fourth hit damages
+  ---
+  duration_ms: 2.9305
+  type: 'test'
+  ...
+# Subtest: intact shield ignores indirect damage, frost, burn and nova freeze
+ok 37 - intact shield ignores indirect damage, frost, burn and nova freeze
+  ---
+  duration_ms: 0.7613
+  type: 'test'
+  ...
+# Subtest: regen restores 5 percent max HP every second without exceeding the cap
+ok 38 - regen restores 5 percent max HP every second without exceeding the cap
+  ---
+  duration_ms: 2.8272
+  type: 'test'
+  ...
+# Subtest: bomb detonates once for half max HP and does not trigger chain
+ok 39 - bomb detonates once for half max HP and does not trigger chain
+  ---
+  duration_ms: 0.8238
+  type: 'test'
+  ...
+# Subtest: frost rank 1 slows 20 percent and rank 5 stops movement without shatter bonus
+ok 40 - frost rank 1 slows 20 percent and rank 5 stops movement without shatter bonus
+  ---
+  duration_ms: 1.0067
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 590.9769

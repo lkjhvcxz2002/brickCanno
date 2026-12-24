@@ -1,0 +1,1027 @@
+TAP version 13
+# Subtest: S01–02 settings isolated and invalid input falls back
+ok 1 - S01–02 settings isolated and invalid input falls back
+  ---
+  duration_ms: 3.0025
+  type: 'test'
+  ...
+# Subtest: S03–04 impact, lethal, shield, material and volley deduplication
+ok 2 - S03–04 impact, lethal, shield, material and volley deduplication
+  ---
+  duration_ms: 1.023
+  type: 'test'
+  ...
+# Subtest: S05–06 attacks produce cues only from effective events
+ok 3 - S05–06 attacks produce cues only from effective events
+  ---
+  duration_ms: 0.5009
+  type: 'test'
+  ...
+# Subtest: S03–06 all material and ability cue mappings, effective and blocked hits
+ok 4 - S03–06 all material and ability cue mappings, effective and blocked hits
+  ---
+  duration_ms: 0.6016
+  type: 'test'
+  ...
+# Subtest: S05 actual engine events expose all fourteen special effects and three evolutions
+ok 5 - S05 actual engine events expose all fourteen special effects and three evolutions
+  ---
+  duration_ms: 17.9057
+  type: 'test'
+  ...
+# Subtest: S01 unlock failure can be retried using same context without replay
+ok 6 - S01 unlock failure can be retried using same context without replay
+  ---
+  duration_ms: 1.5894
+  type: 'test'
+  ...
+# Subtest: S09–10 limits, reserved UI voices, mute, pause and restart cleanup
+ok 7 - S09–10 limits, reserved UI voices, mute, pause and restart cleanup
+  ---
+  duration_ms: 28.7801
+  type: 'test'
+  ...
+# Subtest: S07 music patterns repeat on audio time for 3 complete cycles
+ok 8 - S07 music patterns repeat on audio time for 3 complete cycles
+  ---
+  duration_ms: 63.5582
+  type: 'test'
+  ...
+# Subtest: S07 music tempo and pitch are identical at 1, 1.5, 2 and 3 times simulation speed
+ok 9 - S07 music tempo and pitch are identical at 1, 1.5, 2 and 3 times simulation speed
+  ---
+  duration_ms: 8.7118
+  type: 'test'
+  ...
+# Subtest: S08 turning off music keeps the danger sound active
+ok 10 - S08 turning off music keeps the danger sound active
+  ---
+  duration_ms: 2.5202
+  type: 'test'
+  ...
+# Subtest: S08 danger hysteresis, choosing once per level and end once per run
+ok 11 - S08 danger hysteresis, choosing once per level and end once per run
+  ---
+  duration_ms: 6.9348
+  type: 'test'
+  ...
+# Subtest: every synthesized sample has finite signal and falls silent
+ok 12 - every synthesized sample has finite signal and falls silent
+  ---
+  duration_ms: 60.7275
+  type: 'test'
+  ...
+# Subtest: S11 audio on, muted, unavailable and reduced effects preserve every game step across three seeds
+ok 13 - S11 audio on, muted, unavailable and reduced effects preserve every game step across three seeds
+  ---
+  duration_ms: 7972.1926
+  type: 'test'
+  ...
+# Subtest: damage offers match applied values and rank limits
+ok 14 - damage offers match applied values and rank limits
+  ---
+  duration_ms: 16.2124
+  type: 'test'
+  ...
+# Subtest: count offers match applied values and rank limits
+ok 15 - count offers match applied values and rank limits
+  ---
+  duration_ms: 1.606
+  type: 'test'
+  ...
+# Subtest: pierce offers match applied values and rank limits
+ok 16 - pierce offers match applied values and rank limits
+  ---
+  duration_ms: 1.2026
+  type: 'test'
+  ...
+# Subtest: bounce offers match applied values and rank limits
+ok 17 - bounce offers match applied values and rank limits
+  ---
+  duration_ms: 3.5081
+  type: 'test'
+  ...
+# Subtest: haste offers match applied values and rank limits
+ok 18 - haste offers match applied values and rank limits
+  ---
+  duration_ms: 3.1664
+  type: 'test'
+  ...
+# Subtest: speed offers match applied values and rank limits
+ok 19 - speed offers match applied values and rank limits
+  ---
+  duration_ms: 1.2732
+  type: 'test'
+  ...
+# Subtest: size offers match applied values and rank limits
+ok 20 - size offers match applied values and rank limits
+  ---
+  duration_ms: 0.79
+  type: 'test'
+  ...
+# Subtest: crit offers match applied values and rank limits
+ok 21 - crit offers match applied values and rank limits
+  ---
+  duration_ms: 0.8017
+  type: 'test'
+  ...
+# Subtest: critPower offers match applied values and rank limits
+ok 22 - critPower offers match applied values and rank limits
+  ---
+  duration_ms: 1.2178
+  type: 'test'
+  ...
+# Subtest: xp offers match applied values and rank limits
+ok 23 - xp offers match applied values and rank limits
+  ---
+  duration_ms: 1.6076
+  type: 'test'
+  ...
+# Subtest: choice offers match applied values and rank limits
+ok 24 - choice offers match applied values and rank limits
+  ---
+  duration_ms: 1.1858
+  type: 'test'
+  ...
+# Subtest: lifetime offers match applied values and rank limits
+ok 25 - lifetime offers match applied values and rank limits
+  ---
+  duration_ms: 0.8412
+  type: 'test'
+  ...
+# Subtest: finisher offers match applied values and rank limits
+ok 26 - finisher offers match applied values and rank limits
+  ---
+  duration_ms: 0.7738
+  type: 'test'
+  ...
+# Subtest: shots retain launch stats and guaranteed crit deals 15.75 on impact
+ok 27 - shots retain launch stats and guaranteed crit deals 15.75 on impact
+  ---
+  duration_ms: 6.022
+  type: 'test'
+  ...
+# Subtest: starting technology precedes local ranks and haste stops when CD reaches its floor
+ok 28 - starting technology precedes local ranks and haste stops when CD reaches its floor
+  ---
+  duration_ms: 1.1675
+  type: 'test'
+  ...
+# Subtest: fractional cooldown retains the unused fraction of each step
+ok 29 - fractional cooldown retains the unused fraction of each step
+  ---
+  duration_ms: 10.6142
+  type: 'test'
+  ...
+# Subtest: initial four rows, 9 columns, stable IDs and independent speed
+ok 30 - initial four rows, 9 columns, stable IDs and independent speed
+  ---
+  duration_ms: 6.131
+  type: 'test'
+  ...
+# Subtest: same-column queue preserves gaps and releases on next step
+ok 31 - same-column queue preserves gaps and releases on next step
+  ---
+  duration_ms: 8.6966
+  type: 'test'
+  ...
+# Subtest: spawn at interval, skip occupied entrances without debt
+ok 32 - spawn at interval, skip occupied entrances without debt
+  ---
+  duration_ms: 1.2271
+  type: 'test'
+  ...
+# Subtest: death boundary exact and ignores destroyed bricks
+ok 33 - death boundary exact and ignores destroyed bricks
+  ---
+  duration_ms: 1.3178
+  type: 'test'
+  ...
+# Subtest: D1 portrait matches reference using real FIELD proportions
+ok 34 - D1 portrait matches reference using real FIELD proportions
+  ---
+  duration_ms: 4.55
+  type: 'test'
+  ...
+# Subtest: D1 landscape and compact sizes preserve operable cells, world and HUD
+ok 35 - D1 landscape and compact sizes preserve operable cells, world and HUD
+  ---
+  duration_ms: 10.9231
+  type: 'test'
+  ...
+# Subtest: catalog lists 13 base, 14 special and 3 evolution cards with caps and prerequisites
+ok 36 - catalog lists 13 base, 14 special and 3 evolution cards with caps and prerequisites
+  ---
+  duration_ms: 4.6445
+  type: 'test'
+  ...
+# Subtest: every card reports first and cap offer values, stable derive, and prerequisite text
+ok 37 - every card reports first and cap offer values, stable derive, and prerequisite text
+  ---
+  duration_ms: 31.7542
+  type: 'test'
+  ...
+# Subtest: cards stay unavailable until every prerequisite rank is met
+ok 38 - cards stay unavailable until every prerequisite rank is met
+  ---
+  duration_ms: 2.5825
+  type: 'test'
+  ...
+# Subtest: normal runs start with automatic aim and fire
+ok 39 - normal runs start with automatic aim and fire
+  ---
+  duration_ms: 15.6731
+  type: 'test'
+  ...
+# Subtest: cooldown recovers while the trigger is released and a tap fires when ready
+ok 40 - cooldown recovers while the trigger is released and a tap fires when ready
+  ---
+  duration_ms: 5.4504
+  type: 'test'
+  ...
+# Subtest: touch aim overrides automatic aim and a fresh run targets bricks
+ok 41 - touch aim overrides automatic aim and a fresh run targets bricks
+  ---
+  duration_ms: 1.4263
+  type: 'test'
+  ...
+# Subtest: demo forces auto aim and auto fire without writing tech
+ok 42 - demo forces auto aim and auto fire without writing tech
+  ---
+  duration_ms: 2.576
+  type: 'test'
+  ...
+# Subtest: automatic technology cannot be purchased and old purchases are refunded once
+ok 43 - automatic technology cannot be purchased and old purchases are refunded once
+  ---
+  duration_ms: 1.7855
+  type: 'test'
+  ...
+# Subtest: D2 materials use spawn HP, broken corners use current ratio and unknown HP stays intact
+ok 44 - D2 materials use spawn HP, broken corners use current ratio and unknown HP stays intact
+  ---
+  duration_ms: 2.034
+  type: 'test'
+  ...
+# Subtest: D2 danger projection ignores dead hulls and breaks ties by stable id
+ok 45 - D2 danger projection ignores dead hulls and breaks ties by stable id
+  ---
+  duration_ms: 2.0646
+  type: 'test'
+  ...
+# Subtest: D2 rendered muzzle matches simulation at legal angles, even at peak recoil
+ok 46 - D2 rendered muzzle matches simulation at legal angles, even at peak recoil
+  ---
+  duration_ms: 14.229
+  type: 'test'
+  ...
+# Subtest: D2 fire feedback only tracks real fire, expires in 90ms and resets on restart
+ok 47 - D2 fire feedback only tracks real fire, expires in 90ms and resets on restart
+  ---
+  duration_ms: 4.7857
+  type: 'test'
+  ...
+# Subtest: blast still fires after lethal direct hit; capped damage, unique kills and chain depth
+ok 48 - blast still fires after lethal direct hit; capped damage, unique kills and chain depth
+  ---
+  duration_ms: 16.2755
+  type: 'test'
+  ...
+# Subtest: blast deals 40 to each neighbor in radius and never hits its own center
+ok 49 - blast deals 40 to each neighbor in radius and never hits its own center
+  ---
+  duration_ms: 1.5975
+  type: 'test'
+  ...
+# Subtest: burn refreshes stronger value, ticks four times, and freezes during pause
+ok 50 - burn refreshes stronger value, ticks four times, and freezes during pause
+  ---
+  duration_ms: 6.7753
+  type: 'test'
+  ...
+# Subtest: burn kills once, cannot chain, and a sub-shot never triggers effects
+ok 51 - burn kills once, cannot chain, and a sub-shot never triggers effects
+  ---
+  duration_ms: 1.0785
+  type: 'test'
+  ...
+# Subtest: special cards snapshot at launch and multishot gives only 25% nominal volley increase
+ok 52 - special cards snapshot at launch and multishot gives only 25% nominal volley increase
+  ---
+  duration_ms: 1.9265
+  type: 'test'
+  ...
+# Subtest: lightning jumps nearest, uses ID to break ties, never revisits, and continues after a kill
+ok 53 - lightning jumps nearest, uses ID to break ties, never revisits, and continues after a kill
+  ---
+  duration_ms: 14.1747
+  type: 'test'
+  ...
+# Subtest: overload counts independently and uses the third hit direct damage, then resets
+ok 54 - overload counts independently and uses the third hit direct damage, then resets
+  ---
+  duration_ms: 2.1946
+  type: 'test'
+  ...
+# Subtest: lethal direct hit still starts lightning; indirect damage scores once without chaining blast or frost
+ok 55 - lethal direct hit still starts lightning; indirect damage scores once without chaining blast or frost
+  ---
+  duration_ms: 10.4485
+  type: 'test'
+  ...
+# Subtest: frost slows for 240 ticks, third hit freezes for 120, and queues following bricks
+ok 56 - frost slows for 240 ticks, third hit freezes for 120, and queues following bricks
+  ---
+  duration_ms: 18.8733
+  type: 'test'
+  ...
+# Subtest: shatter uses the old frozen state, boosts derived damage, and never triggers on sub-shot
+ok 57 - shatter uses the old frozen state, boosts derived damage, and never triggers on sub-shot
+  ---
+  duration_ms: 2.3311
+  type: 'test'
+  ...
+# Subtest: special cards enforce prerequisites and shot ranks snapshot before later upgrades
+ok 58 - special cards enforce prerequisites and shot ranks snapshot before later upgrades
+  ---
+  duration_ms: 2.3074
+  type: 'test'
+  ...
+# seed 42 first offer at 7.066666666666666 seconds
+# Subtest: seed 42 first five-card offer within 10 seconds and real selection
+ok 59 - seed 42 first five-card offer within 10 seconds and real selection
+  ---
+  duration_ms: 158.7526
+  type: 'test'
+  ...
+# Subtest: identical seed/actions produce identical complete runs at same tick
+ok 60 - identical seed/actions produce identical complete runs at same tick
+  ---
+  duration_ms: 2026.1208
+  type: 'test'
+  ...
+# Subtest: pause and choice freeze all state; reroll/resume invalid
+ok 61 - pause and choice freeze all state; reroll/resume invalid
+  ---
+  duration_ms: 49.7601
+  type: 'test'
+  ...
+# Subtest: early levels stay cheap and later levels need more XP
+ok 62 - early levels stay cheap and later levels need more XP
+  ---
+  duration_ms: 1.8526
+  type: 'test'
+  ...
+# Subtest: queued level-ups keep XP remainder and reject stale or invalid offers
+ok 63 - queued level-ups keep XP remainder and reject stale or invalid offers
+  ---
+  duration_ms: 4.4072
+  type: 'test'
+  ...
+# Subtest: CD lower bound excludes haste from subsequent offers
+ok 64 - CD lower bound excludes haste from subsequent offers
+  ---
+  duration_ms: 1.7047
+  type: 'test'
+  ...
+# Subtest: death is checked before fire and only settles once
+ok 65 - death is checked before fire and only settles once
+  ---
+  duration_ms: 1.6512
+  type: 'test'
+  ...
+# Subtest: first shot at step one; one second CD and shot snapshot after upgrades
+ok 66 - first shot at step one; one second CD and shot snapshot after upgrades
+  ---
+  duration_ms: 2.7259
+  type: 'test'
+  ...
+# Subtest: event metrics count only actual damage and each kill once
+ok 67 - event metrics count only actual damage and each kill once
+  ---
+  duration_ms: 1.933
+  type: 'test'
+  ...
+# Subtest: getView exposes cheap read-only fields
+ok 68 - getView exposes cheap read-only fields
+  ---
+  duration_ms: 6.3274
+  type: 'test'
+  ...
+# Subtest: nova requires both ranks, retains source slot and only appears once
+ok 69 - nova requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 28.9249
+  type: 'test'
+  ...
+# Subtest: plasma requires both ranks, retains source slot and only appears once
+ok 70 - plasma requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 5.4336
+  type: 'test'
+  ...
+# Subtest: fission requires both ranks, retains source slot and only appears once
+ok 71 - fission requires both ranks, retains source slot and only appears once
+  ---
+  duration_ms: 2.4111
+  type: 'test'
+  ...
+# Subtest: nova freezes only surviving direct explosion victims, never extends freeze or spreads through chain
+ok 72 - nova freezes only surviving direct explosion victims, never extends freeze or spreads through chain
+  ---
+  duration_ms: 16.5632
+  type: 'test'
+  ...
+# Subtest: plasma pulses at 30-tick intervals, picks nearest by ID and uses launch panel damage without overload
+ok 73 - plasma pulses at 30-tick intervals, picks nearest by ID and uses launch panel damage without overload
+  ---
+  duration_ms: 7.7896
+  type: 'test'
+  ...
+# Subtest: nuclear fission adds four 25% children to normal split once even on lethal direct hit
+ok 74 - nuclear fission adds four 25% children to normal split once even on lethal direct hit
+  ---
+  duration_ms: 3.9018
+  type: 'test'
+  ...
+# Subtest: evolved shots keep source max-rank effects and offer cards stay slot-free
+ok 75 - evolved shots keep source max-rank effects and offer cards stay slot-free
+  ---
+  duration_ms: 2.5424
+  type: 'test'
+  ...
+# Subtest: plasma pulses only from living main shots and leaves source lightning intact
+ok 76 - plasma pulses only from living main shots and leaves source lightning intact
+  ---
+  duration_ms: 4.5362
+  type: 'test'
+  ...
+# Subtest: UI displays the evolution name in the same occupied slot
+ok 77 - UI displays the evolution name in the same occupied slot
+  ---
+  duration_ms: 66.7731
+  type: 'test'
+  ...
+# Subtest: gamepad can start, aim, fire, pause and pick a card
+ok 78 - gamepad can start, aim, fire, pause and pick a card
+  ---
+  duration_ms: 612.0103
+  type: 'test'
+  ...
+# Subtest: cooldown fill is empty while cooling and full when ready
+ok 79 - cooldown fill is empty while cooling and full when ready
+  ---
+  duration_ms: 3.3905
+  type: 'test'
+  ...
+# Subtest: standard pad maps turn, point aim, fire and menu buttons
+ok 80 - standard pad maps turn, point aim, fire and menu buttons
+  ---
+  duration_ms: 2.659
+  type: 'test'
+  ...
+# Subtest: queued expansions give 5, 6, 7, 7 at one tick even with three occupied slots
+ok 81 - queued expansions give 5, 6, 7, 7 at one tick even with three occupied slots
+  ---
+  duration_ms: 30.8797
+  type: 'test'
+  ...
+# Subtest: reroll spends once, preserves count and rejects stale actions without mutation
+ok 82 - reroll spends once, preserves count and rejects stale actions without mutation
+  ---
+  duration_ms: 9.2387
+  type: 'test'
+  ...
+# Subtest: reserve evolution and owned special, enforce prerequisites, cap and evolved source
+ok 83 - reserve evolution and owned special, enforce prerequisites, cap and evolved source
+  ---
+  duration_ms: 3.6038
+  type: 'test'
+  ...
+# Subtest: seven distinct legal cards remain for 1000 seeds after all finite bases cap
+ok 84 - seven distinct legal cards remain for 1000 seeds after all finite bases cap
+  ---
+  duration_ms: 545.0302
+  type: 'test'
+  ...
+# Subtest: all starting boards have four rows, six columns, no free XP and a playable move
+ok 85 - all starting boards have four rows, six columns, no free XP and a playable move
+  ---
+  duration_ms: 110.4946
+  type: 'test'
+  ...
+# Subtest: straight lines award 3/5/8/12 and crossing matches count each orb once
+ok 86 - straight lines award 3/5/8/12 and crossing matches count each orb once
+  ---
+  duration_ms: 1.7477
+  type: 'test'
+  ...
+# Subtest: separate matches count as separate combos regardless of color or length
+ok 87 - separate matches count as separate combos regardless of color or length
+  ---
+  duration_ms: 2.623
+  type: 'test'
+  ...
+# Subtest: combo bonus begins on the fourth group and compounds per group
+ok 88 - combo bonus begins on the fourth group and compounds per group
+  ---
+  duration_ms: 2.9239
+  type: 'test'
+  ...
+# Subtest: drag swaps the entire path, rejects teleport and restores original board on cancel
+ok 89 - drag swaps the entire path, rejects teleport and restores original board on cancel
+  ---
+  duration_ms: 1.4492
+  type: 'test'
+  ...
+# Subtest: gravity preserves survivors and the same seed reproduces cascades
+ok 90 - gravity preserves survivors and the same seed reproduces cascades
+  ---
+  duration_ms: 3.2447
+  type: 'test'
+  ...
+# Subtest: without enemies, completed moves grant XP, queue levels and never share combat RNG
+ok 91 - without enemies, completed moves grant XP, queue levels and never share combat RNG
+  ---
+  duration_ms: 34.1465
+  type: 'test'
+  ...
+# Subtest: XP tech and bonus cards scale matched orbs exactly once
+ok 92 - XP tech and bonus cards scale matched orbs exactly once
+  ---
+  duration_ms: 32.5682
+  type: 'test'
+  ...
+# Subtest: pause cancels a drag, freezes refill and blocks new moves in demo and after death
+ok 93 - pause cancels a drag, freezes refill and blocks new moves in demo and after death
+  ---
+  duration_ms: 8.1268
+  type: 'test'
+  ...
+# Subtest: drag timeout starts on first swap, never resets on later swaps, and settles only once
+ok 94 - drag timeout starts on first swap, never resets on later swaps, and settles only once
+  ---
+  duration_ms: 4.9027
+  type: 'test'
+  ...
+# Subtest: sprite materials, damage stages and HP abbreviations follow visual thresholds
+ok 95 - sprite materials, damage stages and HP abbreviations follow visual thresholds
+  ---
+  duration_ms: 9.43
+  type: 'test'
+  ...
+# Subtest: visual event saturation obeys 40 numbers and 120 particles; reduced mode clears decorations
+ok 96 - visual event saturation obeys 40 numbers and 120 particles; reduced mode clears decorations
+  ---
+  duration_ms: 7.2024
+  type: 'test'
+  ...
+# Subtest: visual capture and reduced mode preserve engine state for identical actions
+ok 97 - visual capture and reduced mode preserve engine state for identical actions
+  ---
+  duration_ms: 1297.7447
+  type: 'test'
+  ...
+# Subtest: direct hit budget 0/0
+ok 98 - direct hit budget 0/0
+  ---
+  duration_ms: 13.864
+  type: 'test'
+  ...
+# Subtest: direct hit budget 0/1
+ok 99 - direct hit budget 0/1
+  ---
+  duration_ms: 6.6565
+  type: 'test'
+  ...
+# Subtest: direct hit budget 1/0
+ok 100 - direct hit budget 1/0
+  ---
+  duration_ms: 1.6994
+  type: 'test'
+  ...
+# Subtest: direct hit budget 1/1
+ok 101 - direct hit budget 1/1
+  ---
+  duration_ms: 3.6345
+  type: 'test'
+  ...
+# Subtest: destroyed brick still reflects and effective damage is capped
+ok 102 - destroyed brick still reflects and effective damage is capped
+  ---
+  duration_ms: 2.4676
+  type: 'test'
+  ...
+# Subtest: high-speed thin brick cannot be tunneled through
+ok 103 - high-speed thin brick cannot be tunneled through
+  ---
+  duration_ms: 0.9185
+  type: 'test'
+  ...
+# Subtest: a slow piercing bullet does not damage while still overlapping
+ok 104 - a slow piercing bullet does not damage while still overlapping
+  ---
+  duration_ms: 1.6016
+  type: 'test'
+  ...
+# Subtest: rounded corners: reject broad-phase-only path and find real circular normal
+ok 105 - rounded corners: reject broad-phase-only path and find real circular normal
+  ---
+  duration_ms: 0.8525
+  type: 'test'
+  ...
+# Subtest: wall corner reflects both axes without spending budget
+ok 106 - wall corner reflects both axes without spending budget
+  ---
+  duration_ms: 1.7274
+  type: 'test'
+  ...
+# Subtest: first floor reflection raises shallow angles; later floor reflection mirrors
+ok 107 - first floor reflection raises shallow angles; later floor reflection mirrors
+  ---
+  duration_ms: 4.4711
+  type: 'test'
+  ...
+# Subtest: free ceiling and side walls; lifetime ends at step 720
+ok 108 - free ceiling and side walls; lifetime ends at step 720
+  ---
+  duration_ms: 7.6878
+  type: 'test'
+  ...
+# Subtest: same-time brick contacts are resolved by ascending ID
+ok 109 - same-time brick contacts are resolved by ascending ID
+  ---
+  duration_ms: 1.7779
+  type: 'test'
+  ...
+# Subtest: D1 timeout commits once, cancellation and demo never charge
+ok 110 - D1 timeout commits once, cancellation and demo never charge
+  ---
+  duration_ms: 29.3989
+  type: 'test'
+  ...
+# Subtest: A1–2 captain charges, waits, launches exactly 128 and reacquires
+ok 111 - A1–2 captain charges, waits, launches exactly 128 and reacquires
+  ---
+  duration_ms: 93.5032
+  type: 'test'
+  ...
+# Subtest: B1–4 full stars, extension, pause, capped copies and TTL restoration
+ok 112 - B1–4 full stars, extension, pause, capped copies and TTL restoration
+  ---
+  duration_ms: 444.3543
+  type: 'test'
+  ...
+# Subtest: B2–3 half stars retain progress through misses, ordinary opening
+ok 113 - B2–3 half stars retain progress through misses, ordinary opening
+  ---
+  duration_ms: 3.1241
+  type: 'test'
+  ...
+# Subtest: C1–4 AI counts each cleared color once, caps conversions and rushes
+ok 114 - C1–4 AI counts each cleared color once, caps conversions and rushes
+  ---
+  duration_ms: 32.8956
+  type: 'test'
+  ...
+# Subtest: AI uses actual refill groups and never repeats their color after expiration
+ok 115 - AI uses actual refill groups and never repeats their color after expiration
+  ---
+  duration_ms: 16.8354
+  type: 'test'
+  ...
+# Subtest: C1 real fourth color from a cascade, extra hands locked until the next cycle
+ok 116 - C1 real fourth color from a cascade, extra hands locked until the next cycle
+  ---
+  duration_ms: 714.0365
+  type: 'test'
+  ...
+# Subtest: D2 all speeds agree on projectile counts and damage across pause
+ok 117 - D2 all speeds agree on projectile counts and damage across pause
+  ---
+  duration_ms: 1109.0866
+  type: 'test'
+  ...
+# Subtest: mass volleys and starburst share sound cues per attack
+ok 118 - mass volleys and starburst share sound cues per attack
+  ---
+  duration_ms: 2.3251
+  type: 'test'
+  ...
+# Subtest: C02 cancelled, accepted empty, duplicate and no pilot
+ok 119 - C02 cancelled, accepted empty, duplicate and no pilot
+  ---
+  duration_ms: 41.74
+  type: 'test'
+  ...
+# Subtest: R25 eleven completed picks never grant extra cards or repeat stale choices
+ok 120 - R25 eleven completed picks never grant extra cards or repeat stale choices
+  ---
+  duration_ms: 15.8093
+  type: 'test'
+  ...
+# Subtest: C08 identical seven volleys at all speeds, choice freeze and immutable panel
+ok 121 - C08 identical seven volleys at all speeds, choice freeze and immutable panel
+  ---
+  duration_ms: 289.3726
+  type: 'test'
+  ...
+# Subtest: C08 all pilots preserve cascade XP, late release deduplication and board
+ok 122 - C08 all pilots preserve cascade XP, late release deduplication and board
+  ---
+  duration_ms: 121.9889
+  type: 'test'
+  ...
+# Subtest: C05 charge 0-5, pause after third and restart
+ok 123 - C05 charge 0-5, pause after third and restart
+  ---
+  duration_ms: 150.3437
+  type: 'test'
+  ...
+# Subtest: C04 beam lanes, overlap, multi-shot, dead and empty targets
+ok 124 - C04 beam lanes, overlap, multi-shot, dead and empty targets
+  ---
+  duration_ms: 9.7083
+  type: 'test'
+  ...
+# Subtest: R01 counts separate red groups and merges a six-line
+ok 125 - R01 counts separate red groups and merges a six-line
+  ---
+  duration_ms: 1.986
+  type: 'test'
+  ...
+# Subtest: R11 kills during a cascade defer choices and preserve both XP sources
+ok 126 - R11 kills during a cascade defer choices and preserve both XP sources
+  ---
+  duration_ms: 38.6811
+  type: 'test'
+  ...
+# Subtest: C03 exact first groups ignore subsequent combos
+ok 127 - C03 exact first groups ignore subsequent combos
+  ---
+  duration_ms: 4.3612
+  type: 'test'
+  ...
+# Subtest: five presets validate and keep the documented loadout
+ok 128 - five presets validate and keep the documented loadout
+  ---
+  duration_ms: 253.2304
+  type: 'test'
+  ...
+# Subtest: stars and tesla fire the documented main-shot counts in one second
+ok 129 - stars and tesla fire the documented main-shot counts in one second
+  ---
+  duration_ms: 44.2748
+  type: 'test'
+  ...
+# Subtest: invalid slot count, missing prerequisites, and out-of-range HP or interval are rejected
+ok 130 - invalid slot count, missing prerequisites, and out-of-range HP or interval are rejected
+  ---
+  duration_ms: 3.9659
+  type: 'test'
+  ...
+# Subtest: death off removes crossed bricks without ending or granting XP
+ok 131 - death off removes crossed bricks without ending or granting XP
+  ---
+  duration_ms: 6.4251
+  type: 'test'
+  ...
+# Subtest: applying a new HP restarts the demo at tick 0
+ok 132 - applying a new HP restarts the demo at tick 0
+  ---
+  duration_ms: 73.6422
+  type: 'test'
+  ...
+# Subtest: demo ignores profile tech, skips card selection, and does not write localStorage
+ok 133 - demo ignores profile tech, skips card selection, and does not write localStorage
+  ---
+  duration_ms: 6.3126
+  type: 'test'
+  ...
+# Subtest: demo spawn stays normal after 30 seconds and uses the preset interval
+ok 134 - demo spawn stays normal after 30 seconds and uses the preset interval
+  ---
+  duration_ms: 276.6179
+  type: 'test'
+  ...
+# Subtest: settling Lv.4, 25 kills and 65 seconds awards 7 parts once, and the first damage tech costs 5
+ok 135 - settling Lv.4, 25 kills and 65 seconds awards 7 parts once, and the first damage tech costs 5
+  ---
+  duration_ms: 15.7924
+  type: 'test'
+  ...
+# Subtest: bounce hits unlock the turret skin at 50 and 600 seconds unlocks the rapid cannon
+ok 136 - bounce hits unlock the turret skin at 50 and 600 seconds unlocks the rapid cannon
+  ---
+  duration_ms: 6.8007
+  type: 'test'
+  ...
+# Subtest: a direct hit after a brick bounce increments bounceHits only when the shield does not block
+ok 137 - a direct hit after a brick bounce increments bounceHits only when the shield does not block
+  ---
+  duration_ms: 27.2161
+  type: 'test'
+  ...
+# Subtest: corrupt saves, unknown versions, and storage failures keep the original text and stay playable
+ok 138 - corrupt saves, unknown versions, and storage failures keep the original text and stay playable
+  ---
+  duration_ms: 5.3197
+  type: 'test'
+  ...
+# Subtest: demo, restart, and leaving home do not change the normal save
+ok 139 - demo, restart, and leaving home do not change the normal save
+  ---
+  duration_ms: 7.9538
+  type: 'test'
+  ...
+# Subtest: saved profile reloads tech, cannon choice and best record
+ok 140 - saved profile reloads tech, cannon choice and best record
+  ---
+  duration_ms: 6.0569
+  type: 'test'
+  ...
+# Subtest: split creates two 35% children once, with source contact, root ID and 240-tick lifetime
+ok 141 - split creates two 35% children once, with source contact, root ID and 240-tick lifetime
+  ---
+  duration_ms: 64.0806
+  type: 'test'
+  ...
+# Subtest: split happens on lethal hit; injected child effects cannot create more children
+ok 142 - split happens on lethal hit; injected child effects cannot create more children
+  ---
+  duration_ms: 4.3068
+  type: 'test'
+  ...
+# Subtest: momentum applies only after brick bounce, not pierce or boundary
+ok 143 - momentum applies only after brick bounce, not pierce or boundary
+  ---
+  duration_ms: 7.4858
+  type: 'test'
+  ...
+# Subtest: acceleration multiplies on brick reflection and caps at triple launch speed
+ok 144 - acceleration multiplies on brick reflection and caps at triple launch speed
+  ---
+  duration_ms: 4.3856
+  type: 'test'
+  ...
+# Subtest: aim uses nearest other brick with stable ID and never turns into the original surface
+ok 145 - aim uses nearest other brick with stable ID and never turns into the original surface
+  ---
+  duration_ms: 4.2508
+  type: 'test'
+  ...
+# Subtest: heavy and fifth-volley charge combine; entire volley receives same snapshot
+ok 146 - heavy and fifth-volley charge combine; entire volley receives same snapshot
+  ---
+  duration_ms: 42.1593
+  type: 'test'
+  ...
+# Subtest: turrets fire independently each second at lowest brick, pause and reset cleanly
+ok 147 - turrets fire independently each second at lowest brick, pause and reset cleanly
+  ---
+  duration_ms: 30.5505
+  type: 'test'
+  ...
+# Subtest: all seven cards are special, cap at documented ranks and occupy one slot each
+ok 148 - all seven cards are special, cap at documented ranks and occupy one slot each
+  ---
+  duration_ms: 2.6321
+  type: 'test'
+  ...
+# Subtest: D3 production formula matches reference tokens, gates and smoothing at 30/60/120Hz
+ok 149 - D3 production formula matches reference tokens, gates and smoothing at 30/60/120Hz
+  ---
+  duration_ms: 37.0957
+  type: 'test'
+  ...
+# Subtest: D3 counts actual visible effects before quality caps, expiration and duplicate overload
+ok 150 - D3 counts actual visible effects before quality caps, expiration and duplicate overload
+  ---
+  duration_ms: 4.5885
+  type: 'test'
+  ...
+# Subtest: D3 pause, reduced motion, off, restart and independent RNG
+ok 151 - D3 pause, reduced motion, off, restart and independent RNG
+  ---
+  duration_ms: 530.8202
+  type: 'test'
+  ...
+# Subtest: initial rows stay normal and special kinds unlock at 30/60/90 seconds
+ok 152 - initial rows stay normal and special kinds unlock at 30/60/90 seconds
+  ---
+  duration_ms: 27.9104
+  type: 'test'
+  ...
+# Subtest: after 30 seconds new bricks are special about 20 percent of the time and split evenly
+ok 153 - after 30 seconds new bricks are special about 20 percent of the time and split evenly
+  ---
+  duration_ms: 21.7488
+  type: 'test'
+  ...
+# Subtest: enhanced bricks have triple HP and gold kills grant one XP
+ok 154 - enhanced bricks have triple HP and gold kills grant one XP
+  ---
+  duration_ms: 21.7897
+  type: 'test'
+  ...
+# Subtest: armor reduces each damage instance by 3 and never below 1
+ok 155 - armor reduces each damage instance by 3 and never below 1
+  ---
+  duration_ms: 7.0261
+  type: 'test'
+  ...
+# Subtest: shield blocks three direct hits without effects, then the fourth hit damages
+ok 156 - shield blocks three direct hits without effects, then the fourth hit damages
+  ---
+  duration_ms: 10.7831
+  type: 'test'
+  ...
+# Subtest: intact shield ignores indirect damage, frost, burn and nova freeze
+ok 157 - intact shield ignores indirect damage, frost, burn and nova freeze
+  ---
+  duration_ms: 4.6426
+  type: 'test'
+  ...
+# Subtest: regen restores 5 percent max HP every second without exceeding the cap
+ok 158 - regen restores 5 percent max HP every second without exceeding the cap
+  ---
+  duration_ms: 9.6058
+  type: 'test'
+  ...
+# Subtest: bomb detonates once for half max HP and does not trigger chain
+ok 159 - bomb detonates once for half max HP and does not trigger chain
+  ---
+  duration_ms: 3.8732
+  type: 'test'
+  ...
+# Subtest: frost rank 1 slows 20 percent and rank 5 stops movement without shatter bonus
+ok 160 - frost rank 1 slows 20 percent and rank 5 stops movement without shatter bonus
+  ---
+  duration_ms: 5.0684
+  type: 'test'
+  ...
+# Subtest: three deterministic independent RNG streams
+ok 161 - three deterministic independent RNG streams
+  ---
+  duration_ms: 11.9666
+  type: 'test'
+  ...
+# Subtest: fixed clock gives identical steps for 30/60/120 Hz
+ok 162 - fixed clock gives identical steps for 30/60/120 Hz
+  ---
+  duration_ms: 4.6977
+  type: 'test'
+  ...
+# Subtest: frame catch-up cap, drop accounting and pause/restart reset
+ok 163 - frame catch-up cap, drop accounting and pause/restart reset
+  ---
+  duration_ms: 1.6179
+  type: 'test'
+  ...
+# Subtest: clock scales simulation steps by 1x 1.5x 2x and 3x
+ok 164 - clock scales simulation steps by 1x 1.5x 2x and 3x
+  ---
+  duration_ms: 1.186
+  type: 'test'
+  ...
+# Subtest: paused clock does not advance even if speed is 3x
+ok 165 - paused clock does not advance even if speed is 3x
+  ---
+  duration_ms: 1.3969
+  type: 'test'
+  ...
+# Subtest: stops catch-up immediately on a modal
+ok 166 - stops catch-up immediately on a modal
+  ---
+  duration_ms: 1.716
+  type: 'test'
+  ...
+# Subtest: manual turn clamps and volley shifts within legal range
+ok 167 - manual turn clamps and volley shifts within legal range
+  ---
+  duration_ms: 4.3811
+  type: 'test'
+  ...
+# UI fixture result: 05:22 Lv.9 擊破 474 selections 8
+# UI fixture result: 05:22 Lv.9 擊破 474 selections 8
+# Subtest: main UI plays a complete natural run with one animation loop and 10 clean restarts
+ok 168 - main UI plays a complete natural run with one animation loop and 10 clean restarts
+  ---
+  duration_ms: 3780.2741
+  type: 'test'
+  ...
+# Subtest: portable HTML executes the same complete UI flow
+ok 169 - portable HTML executes the same complete UI flow
+  ---
+  duration_ms: 9521.5013
+  type: 'test'
+  ...
+1..169
+# tests 169
+# suites 0
+# pass 169
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15543.3128

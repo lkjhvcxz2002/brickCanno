@@ -1,0 +1,73 @@
+{
+  "turrets": 2,
+  "tick": 122,
+  "shots": 14,
+  "aux": 2,
+  "impact": {
+    "tick": 136,
+    "phase": "running",
+    "events": [
+      "hit",
+      "damage",
+      "explosion",
+      "lightning",
+      "damage",
+      "lightning",
+      "damage",
+      "lightning",
+      "damage",
+      "bounce"
+    ],
+    "xp": 0,
+    "kills": 0,
+    "shots": 20
+  },
+  "reduced": {
+    "tick": 136,
+    "phase": "running",
+    "events": [
+      "hit",
+      "damage",
+      "explosion",
+      "lightning",
+      "damage",
+      "lightning",
+      "damage",
+      "lightning",
+      "damage",
+      "bounce"
+    ],
+    "xp": 0,
+    "kills": 0,
+    "shots": 20
+  },
+  "threat": {
+    "tick": 136,
+    "phase": "running",
+    "events": [
+      "hit",
+      "damage",
+      "explosion",
+      "lightning",
+      "damage",
+      "lightning",
+      "damage",
+      "lightning",
+      "damage",
+      "bounce"
+    ],
+    "xp": 0,
+    "kills": 0,
+    "shots": 20
+  },
+  "over": {
+    "tick": 137,
+    "phase": "over",
+    "events": [],
+    "xp": 0,
+    "kills": 0,
+    "shots": 20
+  },
+  "browser": "161.0.8219.4",
+  "errors": []
+}
