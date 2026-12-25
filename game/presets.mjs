@@ -6,7 +6,7 @@ const presetList = [
   { id: 'stars', name: '滿天星', ranks: { split: 1 }, cd: 0.2 },
   { id: 'nuke', name: '核彈', ranks: { count: 0, haste: 2, heavy: 3, blast: 5, chain: 3 } },
   { id: 'tesla', name: '電磁機關砲', ranks: { count: 19, haste: 22, lightning: 5, overload: 3 } },
-  { id: 'ricochet', name: '永動彈射', ranks: { bounce: 15, momentum: 5, accelerate: 3, aim: 3, lifetime: 4 } },
+  { id: 'ricochet', name: '永動彈射', ranks: { bounce: 15, momentum: 5, accelerate: 3, aim: 3 } },
   { id: 'icefire', name: '冰火爆破', ranks: { frost: 5, shatter: 3, blast: 5 }, evolved: { frost: 'nova' } }
 ];
 
