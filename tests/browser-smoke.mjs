@@ -38,9 +38,17 @@ try{
  await makeMatch(page,[2,3]);
  if(!await cards.count())await makeMatch(page,[1,7]);
  assert.equal(await cards.count(),5);
+ const offerText=await cards.allTextContents();
+ assert.deepEqual(await page.locator('[data-card-id]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('data-card-id'))),['bounce','pierce','count','damage','haste']);
+ assert.match(offerText.join('\n'),/反彈/);
+ assert.match(offerText.join('\n'),/0 次→1 次 \/ 720→792 \/ 6 秒→7 秒/);
+ assert.match(offerText.join('\n'),/1 顆→2 顆 \/ 單發 7 \/ 整輪 7→14/);
+ assert.match(offerText.join('\n'),/7 → 10\.5/);
+ assert.doesNotMatch(offerText.join('\n'),/高速彈|長效砲彈|暴擊傷害|暴擊率/);
  await page.screenshot({timeout:5000,path:join(evidence,'choosing.png')});
  await click(page.locator('[data-card-id=bounce]'));
  assert.match(await page.locator('#stats').textContent(),/反彈 1/);
+ assert.match(await page.locator('#stats').textContent(),/壽命 7 秒/);
  const pause=page.getByRole('button',{name:'暫停',exact:true});
  assert.ok(await pause.isVisible());
  await click(pause);const paused=await page.locator('#status').innerText();

@@ -80,10 +80,10 @@ test('reserve evolution and owned special, enforce prerequisites, cap and evolve
   assert.ok(!next.includes('nova')&&!next.includes('a')&&next.includes('b'));
 });
 
-test('seven distinct legal cards remain for 1000 seeds after all finite bases cap',()=>{
+test('six distinct legal cards remain for 1000 seeds after all finite bases cap',()=>{
   for(let seed=0;seed<1000;seed++){
     const run=createRun({seed});
-    Object.assign(run.ranks,{choice:2,count:19,haste:22,speed:20,size:10,crit:10,blast:5,chain:3,burn:3,
+    Object.assign(run.ranks,{choice:2,count:19,haste:22,size:10,blast:5,chain:3,burn:3,
       lightning:5,overload:3,frost:5,shatter:3,split:3,momentum:5,accelerate:3,aim:3,heavy:3,charge:3,turret:2,
       nova:1,plasma:1,fission:1});
     Object.assign(run.ranks,{bounce:5});
@@ -92,8 +92,8 @@ test('seven distinct legal cards remain for 1000 seeds after all finite bases ca
     run.stats=derive(run);
     run.offerId=2;
     const cards=offer(run);
-    assert.equal(cards.length,7);
-    assert.equal(new Set(cards.map(c=>c.id)).size,7);
+    assert.equal(cards.length,6);
+    assert.equal(new Set(cards.map(c=>c.id)).size,6);
     assert.ok(cards.every(c=>catalog[c.id].maxRank===Infinity));
   }
 });

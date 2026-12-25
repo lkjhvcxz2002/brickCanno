@@ -62,6 +62,7 @@ test('nova freezes only surviving direct explosion victims, never extends freeze
 
 test('plasma pulses at 30-tick intervals, picks nearest by ID and uses launch panel damage without overload',()=>{
   const r=fixture();
+  r.autoFire=false;
   Object.assign(r.ranks,{lightning:5,bounce:5,overload:3,damage:2,heavy:3,charge:3});
   r.evolved.lightning='plasma';r.stats=derive(r);
   const s={...createShot(r,90,true),x:300,y:300,vx:0,vy:0};r.shots=[s];
@@ -72,12 +73,12 @@ test('plasma pulses at 30-tick intervals, picks nearest by ID and uses launch pa
   assert.equal(a.hp,5);
   dispatch(r,{type:'pause'});for(let i=0;i<100;i++)step(r);dispatch(r,{type:'resume'});
   step(r);
-  near(a.hp,1.85);assert.equal(a.status.overload,2);assert.equal(b.hp,1000);
+  near(a.hp,0.8);assert.equal(a.status.overload,2);assert.equal(b.hp,1000);
   step(r);for(let i=0;i<29;i++)step(r);
   assert.equal(r.metrics.kills,1);
   assert.equal(b.hp,1000);assert.equal(far.hp,1000);
   for(let i=0;i<30;i++)step(r);
-  near(b.hp,996.85);
+  near(b.hp,995.8);
   assert.equal(b.status.overload,2);
   assert.ok(r.events.filter(e=>e.type==='damage').every(e=>e.tags.includes('plasma')));
 });

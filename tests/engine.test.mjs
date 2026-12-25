@@ -102,7 +102,7 @@ test('first shot at step one; one second CD and shot snapshot after upgrades',()
   step(r);assert.equal(r.tick,121);assert.equal(r.metrics.mainShots,2);
   r.xp=9;step(r);choose(r,'damage');const old=r.shots.map(s=>s.damage);
   assert.ok(old.every(v=>v===7));r.cannon.cooldown=0;step(r);
-  assert.equal(r.shots.at(-1).damage,8.75);
+  assert.equal(r.shots.at(-1).damage,10.5);
 });
 test('event metrics count only actual damage and each kill once',()=>{
   const r=createRun();r.controls.spawn=false;r.controls.fire=false;

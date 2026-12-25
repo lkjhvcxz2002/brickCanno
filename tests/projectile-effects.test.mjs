@@ -86,10 +86,10 @@ test('heavy and fifth-volley charge combine; entire volley receives same snapsho
   const charged=r.shots.filter(s=>s.charged);
   assert.equal(charged.length,2);
   for(const s of charged){
-    near(s.radius,22.5);near(Math.hypot(s.vx,s.vy),504);near(s.damage,4.375*2.8*3);
+    near(s.radius,22.5);near(Math.hypot(s.vx,s.vy),504);near(s.damage,7*2.8*3);
   }
   const normal=r.shots.find(s=>!s.charged);
-  near(normal.radius,15);near(normal.damage,4.375*2.8);
+  near(normal.radius,15);near(normal.damage,7*2.8);
   r.ranks.heavy=0;r.ranks.charge=0;r.stats=derive(r);
   assert.equal(charged[0].effects.heavy,3);assert.equal(charged[0].effects.charge,2);
 });
@@ -107,7 +107,7 @@ test('turrets fire independently each second at lowest brick, pause and reset cl
   const fire=r.events.filter(e=>e.type==='fire'&&e.shotKind==='turret');
   assert.deepEqual(fire.map(e=>e.targetId),[2,2]);
   for(const s of r.shots.filter(s=>s.kind==='turret')){
-    near(s.damage,5.25);assert.equal(s.ttl,239);assert.equal(s.pierce,0);
+    near(s.damage,7);assert.equal(s.ttl,239);assert.equal(s.pierce,0);
     assert.equal(s.bounce,0);assert.equal(s.effects,undefined);
   }
   for(let i=0;i<120;i++)step(r);

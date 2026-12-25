@@ -1,11 +1,7 @@
-# Brick Cannon｜M00～M06 已完成，等待試玩驗收
-- 入口 [試玩版](P1-preview.html) · [測試、截圖、動畫](evidence/pilots-v2/README.md) · [規格](docs/pilots-v2/START-HERE.md)。
-- 五位皆由轉珠直接發動。R11 直行雷射、R16 蓄能釋放沿用原版。正常局擊破 1 XP，消珠倍率只作用於消珠，連鎖結束後選卡。
-- R01 首消跨手三紅組，2／4／8 座，8 秒 128 枚，空場最多 32 巡航。
-- R06 首消 3 組一星、2 或 4 組半星，滿三星 8 秒。連續精準三手 10 秒加 12 顆，延長最多 14 秒。複製上限 120。
-- R25 首消及天降逐組計色，跨手四色自動接管 10 秒，最多 24 架。已替換五次選卡贈禮。
-- dist/game/pilot-{config,captain,stars,weapons,data}.mjs、pilots、evolution、physics、engine、bricks。dist/ui/pilot-{battle,fx,ui}.mjs、render、sky、cabin.css、audio/events。
-- 26 張 PNG 在 dist/assets/pilots/v2/，v2.mjs 管理尺寸與預載。tools/build-preview.mjs 內嵌資產，import-pilots 不再覆寫技能。
-- 169 項專案、30 項歷史規格、13 套瀏覽器通過。tests/pilot-v2.test.mjs、pilot-v2-browser.mjs、pilot-v2-balance.mjs 可重現。
-- 各 10 局首次爆發中位 3／4／2 手，七分鐘存活 10／10／6 局。AI 清場中位 0 次，待實機確認強度。錄影空場由測試清除敵群。
-- 下一步等待玩家驗收。存檔 brick-cannon.v1，音訊 brick-cannon.audio.v1。
+# Brick Cannon｜卡池合併與基礎數值已改，等待試玩驗收
+- 入口 [試玩版](P1-preview.html)。反彈同時加次數、彈速與壽命；暴擊同時加機率與倍率。已移除高速彈、長效砲彈、暴擊傷害。
+- 多重射擊單發不變、整輪 ×(1+r)。火力每級 +50% 起始傷害。快速裝填 CD ×0.85，下限 0.10 秒。
+- 首組仍為反彈、貫穿、多重射擊、火力強化、快速裝填。特殊欄 3。電漿球仍需反彈 5、閃電 5。
+- 駕駛員係數、消珠規則、經驗曲線未改。永動彈射改由 bounce=15 提供彈速 1800、壽命 21 秒。
+- 驗證：`npm test`、`npm run test:browser`、`npm run build:preview`。存檔 brick-cannon.v1。
+- 下一步等待玩家驗收卡池手感。

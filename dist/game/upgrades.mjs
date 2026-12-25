@@ -18,12 +18,12 @@ export function derive(run) {
   const start=run.startStats??BASE;
   return Object.freeze({
     ...start, choiceCount:5+(r.choice||0), xpMultiplier:(start.xpMultiplier??1)*(1+.2*(r.xp||0)),
-    speed:BASE.speed*(1+.2*(r.speed||0)), radius:BASE.radius*(1+.2*(r.size||0)),
+    speed:Math.min(3600,BASE.speed*(1+.1*(r.bounce||0))), radius:BASE.radius*(1+.2*(r.size||0)),
     crit:Math.min(100,5+10*(r.crit||0)),
-    critPower:1.5+.5*(r.critPower||0), finisher:1+.3*(r.finisher||0), count:BASE.count+(r.count||0), pierce:BASE.pierce+(r.pierce||0),
-    bounce:BASE.bounce+(r.bounce||0), damage:start.damage*(1+.25*(r.damage||0)),
-    shotDamageMultiplier:(1+.25*(r.count||0))/(1+(r.count||0)),
-    cd:Math.max(.1, start.cd*.9**(r.haste||0)), lifetime:BASE.lifetime+(r.lifetime||0)
+    critPower:1.5+.5*(r.crit||0), finisher:1+.3*(r.finisher||0), count:BASE.count+(r.count||0), pierce:BASE.pierce+(r.pierce||0),
+    bounce:BASE.bounce+(r.bounce||0), damage:start.damage*(1+.5*(r.damage||0)),
+    shotDamageMultiplier:1,
+    cd:Math.max(.1, start.cd*.85**(r.haste||0)), lifetime:BASE.lifetime+(r.bounce||0)
   });
 }
 
@@ -52,8 +52,8 @@ function sample(run,pool) {
   }
   const count=run.stats.choiceCount;
   while(selected.length<count && remaining.length)selected.push(draw(remaining));
-  if(selected.length<count){
-    const message='選卡池缺少合法選項：'+(count-selected.length);
+  if(!selected.length){
+    const message='選卡池缺少合法選項：'+count;
     if(typeof location==='undefined'||['localhost','127.0.0.1'].includes(location.hostname))throw new Error(message);
     console.error(message);
   }
@@ -75,7 +75,9 @@ export function offer(run,pool=catalog) {
     const rank=run.ranks[id]||0;
     const next=derive({startStats:run.startStats,ranks:{...run.ranks,[id]:rank+1}});
     const label=(stats,level)=>{
-      if(id==='count')return stats.count+' 顆 / 單發 '+round(stats.damage*stats.shotDamageMultiplier);
+      if(id==='bounce')return stats.bounce+' 次 / '+round(stats.speed)+' / '+stats.lifetime+' 秒';
+      if(id==='count')return stats.count+' 顆 / 單發 '+round(stats.damage*stats.shotDamageMultiplier)+' / 整輪 '+round(stats.damage*stats.shotDamageMultiplier*stats.count);
+      if(id==='crit')return stats.crit+'% / '+round(stats.critPower)+' 倍';
       if(id==='blast')return level?round(30+10*level)+'% / 半徑 '+(72+12*level):'未取得';
       if(id==='chain')return level?level+' 層 / 60% 傷害':'未取得';
       if(id==='burn')return level?10*level+'% 傷害 × 4':'未取得';

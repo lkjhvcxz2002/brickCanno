@@ -72,7 +72,8 @@ test('five presets validate and keep the documented loadout', () => {
 
   const ricochet = demo('ricochet');
   assert.equal(ricochet.stats.bounce, 15);
-  assert.equal(ricochet.stats.lifetime, 10);
+  assert.equal(ricochet.stats.lifetime, 21);
+  near(ricochet.stats.speed, 1800);
   assert.equal(ricochet.ranks.momentum, 5);
   assert.equal(ricochet.ranks.accelerate, 3);
   assert.equal(ricochet.ranks.aim, 3);
@@ -86,7 +87,7 @@ test('five presets validate and keep the documented loadout', () => {
   assert.ok(bounced);
   assert.ok(Math.hypot(bounced.vx, bounced.vy) > bounced.launchSpeed);
   assert.equal(createShot(ricochet, 90).bounce, 15);
-  assert.equal(createShot(ricochet, 90).ttl, 1200);
+  assert.equal(createShot(ricochet, 90).ttl, 2520);
 
   const icefire = demo('icefire');
   assert.equal(icefire.ranks.frost, 5);
@@ -97,9 +98,9 @@ test('five presets validate and keep the documented loadout', () => {
   assert.ok(icefire.slots.includes('frost'));
   assert.equal(createShot(icefire, 90).effects.nova, true);
   icefire.controls.spawn = false;
-  icefire.bricks = [brick(1, 322, 200, 40), brick(2, 400, 200, 10000, 5)];
-  for (let i = 0; i < 180 && icefire.bricks[1].status.frozenUntil === undefined; i++) step(icefire);
-  assert.ok(icefire.bricks[1].status.frozenUntil !== undefined);
+  icefire.bricks = [brick(1, 322, 200, 400), brick(2, 400, 200, 10000, 5)];
+  for (let i = 0; i < 180 && icefire.bricks.find(b => b.id === 2)?.status.frozenUntil === undefined; i++) step(icefire);
+  assert.ok(icefire.bricks.find(b => b.id === 2)?.status.frozenUntil !== undefined);
 });
 
 test('stars and tesla fire the documented main-shot counts in one second', () => {

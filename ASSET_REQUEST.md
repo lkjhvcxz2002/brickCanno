@@ -79,7 +79,7 @@
 |結算帶、角色空座、被動、倒數、珠槽|ui/{combo,empty-seat,passive,timer,socket}.svg|128² ×5 透，程序|Yellow slanted ribbon, vacant pilot helmet insignia, condition pip, time track, square inset socket.|
 |其他頁共用面板、選卡、科技、零件、音量、紀錄|ui/{panel,card,tech,parts,audio,record}.svg|128² ×6 透，D6|Modular frame, upgrade plate, circuit, gear, speaker and medal. |
 
-能力 id 取 game/catalog.mjs，每項獨立檔。bounce、pierce、count、damage、haste、choice、xp、finisher、critPower、speed、size、crit、lifetime、blast、chain、burn、lightning、overload、frost、shatter、split、momentum、accelerate、aim、heavy、charge、turret、nova、plasma、fission。
+能力 id 取 game/catalog.mjs，每項獨立檔。bounce、pierce、count、damage、haste、choice、xp、finisher、size、crit、blast、chain、burn、lightning、overload、frost、shatter、split、momentum、accelerate、aim、heavy、charge、turret、nova、plasma、fission。
 
 - 共用錨點為中心，透明邊約 5%，覆層共用母圖原點。機身適配 76×36 世界框，中央預留至少 60% 給動態 HP。砲管建議軸 (64,128)、口 (224,128)，主砲對應 32 世界單位。肖像右下對齊，帶寬約 25%，下緣不可跨珠盤。珠圖占格約 80%，圖標顯示 20–36 CSS px。框用切片或 CSS，數字與斜切填充獨立。
 - 程序件為可選替換規格，無須先交圖。D1 使用 CSS、內嵌向量與既有像素暫圖。尚無外部原畫授權記錄。交圖時逐件附來源、作者、商用／修改授權、錨點、透明邊、顯示尺寸與版本。不得裁用定稿或打包未授權字型。

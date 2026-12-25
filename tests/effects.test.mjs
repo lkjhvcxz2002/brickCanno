@@ -54,7 +54,7 @@ test('burn kills once, cannot chain, and a sub-shot never triggers effects',()=>
   assert.deepEqual(tickEffects(r),[]);
 });
 
-test('special cards snapshot at launch and multishot gives only 25% nominal volley increase',()=>{
+test('special cards snapshot at launch and multishot doubles nominal volley damage',()=>{
   const r=fixture();
   const original=createShot(r,90);
   Object.assign(r.ranks,{blast:1,chain:1,burn:2,count:1});
@@ -64,5 +64,5 @@ test('special cards snapshot at launch and multishot gives only 25% nominal voll
   assert.deepEqual(upgraded.effects,{blast:1,chain:1,burn:2,lightning:0,overload:0,frost:0,shatter:0,
     split:0,momentum:0,accelerate:0,aim:0,heavy:0,charge:0,nova:false,plasma:false,fission:false});
   assert.equal(original.damage,7);assert.equal(-original.vy,720);
-  assert.equal(upgraded.damage,4.375);assert.equal(upgraded.damage*r.stats.count,8.75);
+  assert.equal(upgraded.damage,7);assert.equal(upgraded.damage*r.stats.count,14);
 });

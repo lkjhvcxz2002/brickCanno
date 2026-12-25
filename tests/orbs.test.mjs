@@ -153,7 +153,7 @@ test('without enemies, completed moves grant XP, queue levels and never share co
   assert.equal(dispatch(r,{type:'orbStart',index:1}),false);
   assert.equal(dispatch(r,{type:'pick',offerId:r.offerId,id:'damage'}),true);
   assert.equal(r.level,2);assert.equal(r.xp,2);assert.equal(r.phase,'running');
-  assert.equal(r.stats.damage,8.75);
+  assert.equal(r.stats.damage,10.5);
 });
 test('XP tech and bonus cards scale matched orbs exactly once',()=>{
   const r=createRun({profile:{tech:{xp:2}}});

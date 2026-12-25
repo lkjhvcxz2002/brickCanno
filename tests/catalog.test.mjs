@@ -6,7 +6,7 @@ import { derive, offer } from '../dist/game/upgrades.mjs';
 
 const caps = {
   bounce: Infinity, pierce: Infinity, count: 19, damage: Infinity, haste: 22, choice: 2, xp: Infinity,
-  finisher: Infinity, critPower: Infinity, speed: 20, size: 10, crit: 10, lifetime: Infinity,
+  finisher: Infinity, size: 10, crit: Infinity,
   blast: 5, chain: 3, burn: 3, lightning: 5, overload: 3, frost: 5, shatter: 3, split: 3,
   momentum: 5, accelerate: 3, aim: 3, heavy: 3, charge: 3, turret: 2, nova: 1, plasma: 1, fission: 1
 };
@@ -16,9 +16,9 @@ const requires = {
 };
 const sources = { nova: 'frost', plasma: 'lightning', fission: 'blast' };
 const notes = {
-  bounce: ['反彈'], pierce: ['穿過'], count: ['25%'], damage: ['25%'], haste: ['10%', '0.10'],
-  choice: ['下一組'], xp: ['20%'], finisher: ['30%'], critPower: ['0.5'], speed: ['20%'],
-  size: ['20%'], crit: ['10', '100%'], lifetime: ['一秒'],
+  bounce: ['反彈', '10%', '3600', '一秒'], pierce: ['穿過'], count: ['100%'], damage: ['50%'], haste: ['85%', '0.10'],
+  choice: ['下一組'], xp: ['20%'], finisher: ['30%'],
+  size: ['20%'], crit: ['10', '100%', '0.5'],
   blast: ['範圍'], chain: ['60%'], burn: ['半秒', '四次'], lightning: ['180', '45%'],
   overload: ['三次'], frost: ['20%', '2 秒', '三次'], shatter: ['凍結'], split: ['35%', '2 秒'],
   momentum: ['反彈'], accelerate: ['3 倍'], aim: ['最近'], heavy: ['速度'], charge: ['第 5 輪'],
@@ -57,13 +57,16 @@ function offered(id, rank) {
   return run.offers.find(card => card.id === id);
 }
 
-test('catalog lists 13 base, 14 special and 3 evolution cards with caps and prerequisites', () => {
+test('catalog lists 10 base, 14 special and 3 evolution cards with caps and prerequisites', () => {
   const cards = Object.values(catalog);
-  assert.equal(cards.filter(card => card.type === 'base').length, 13);
+  assert.equal(cards.filter(card => card.type === 'base').length, 10);
   assert.equal(cards.filter(card => card.type === 'special').length, 14);
   assert.equal(cards.filter(card => card.type === 'evolution').length, 3);
-  assert.equal(cards.length, 30);
+  assert.equal(cards.length, 27);
   assert.equal(catalog.sweep, undefined);
+  assert.equal(catalog.speed, undefined);
+  assert.equal(catalog.lifetime, undefined);
+  assert.equal(catalog.critPower, undefined);
   for (const card of cards) {
     assert.equal(typeof card.name, 'string');
     assert.ok(card.name);
@@ -90,7 +93,7 @@ test('every card reports first and cap offer values, stable derive, and prerequi
     } else {
       assert.notEqual(fresh.after, fresh.before);
     }
-    const cap = Number.isFinite(card.maxRank) ? card.maxRank : 30;
+    const cap = card.id === 'haste' ? 15 : Number.isFinite(card.maxRank) ? card.maxRank : 30;
     if (cap > 1) {
       const grown = offered(card.id, cap - 1);
       assert.equal(grown.rank, cap - 1);
